@@ -166,6 +166,11 @@ nav .call:hover{transform:scale(1.05)}
 footer{padding:50px 0 110px;border-top:1px solid var(--line);color:var(--mut);font-size:13.5px}
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;line-height:1.6}
 footer a{color:var(--gold)}
+@media(min-width:861px){.badge{display:none!important}
+.ball{transition:top .9s cubic-bezier(.5,0,.9,.35),transform 1.8s cubic-bezier(.22,1,.36,1),box-shadow 1.8s ease}
+.rail a:first-of-type{transition:border-color .4s,transform 1.8s cubic-bezier(.22,1,.36,1)}
+.rail.intro .ball{transform:translateX(-46px) scale(1.55);box-shadow:0 0 30px 9px rgba(230,59,46,.85),0 0 70px 18px rgba(230,59,46,.35)}
+.rail.intro a:first-of-type{transform:translateX(-46px)}}
 /* rail */
 .rail{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:60;height:300px;width:2px}
 .rail .line{position:absolute;left:0;top:0;bottom:0;width:2px;background:rgba(255,255,255,.12);border-radius:2px}
@@ -343,7 +348,7 @@ const secs=[...document.querySelectorAll('section[data-label]')],rail=document.g
 const dots=secs.map((s,i)=>{const a=document.createElement('a');a.href='#'+s.id;a.innerHTML='<span>'+s.dataset.label+'</span>';a.style.top=(i/(secs.length-1)*100)+'%';rail.appendChild(a);return a});
 let cur=-1;
 function setActive(i){if(i===cur)return;const first=cur<0;cur=i;dots.forEach((d,k)=>d.classList.toggle('on',k===i));ball.classList.remove('land');ball.style.transitionDuration=first?'0s':'.9s';ball.style.top=dots[i].style.top;if(!first)setTimeout(()=>{ball.classList.add('land')},880)}
-function onScroll(){const mid=scrollY+innerHeight*.45;let i=0;secs.forEach((s,k)=>{if(s.offsetTop<=mid)i=k});setActive(i);const p=scrollY/(document.documentElement.scrollHeight-innerHeight);fill.style.height=(p*100)+'%'}
+function onScroll(){const mid=scrollY+innerHeight*.45;let i=0;secs.forEach((s,k)=>{if(s.offsetTop<=mid)i=k});setActive(i);rail.classList.toggle('intro',scrollY<4&&innerWidth>860);const p=scrollY/(document.documentElement.scrollHeight-innerHeight);fill.style.height=(p*100)+'%'}
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 // bento fly-in directions
 const dirs=[['-120px','-80px','-6deg'],['120px','-80px','5deg'],['-120px','80px','4deg'],['120px','80px','-5deg'],['0px','110px','0deg']];
