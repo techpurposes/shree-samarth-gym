@@ -104,6 +104,11 @@ nav .call:hover{transform:scale(1.05)}
 .who b{display:block;font-weight:600;color:var(--tx)}.who em{font-style:normal;color:var(--mut);font-size:12.5px}
 .who a{color:var(--gold);font-weight:600;white-space:nowrap;display:inline-flex;gap:6px;transition:.3s}
 .who a:hover{gap:11px}
+.tile.sx{justify-content:flex-end;min-height:0}
+.tile.sx .art{position:absolute;inset:0;width:100%;height:100%;color:rgba(255,107,87,.5);pointer-events:none}
+.tile.sx>div{position:relative}
+.tile.sx.gl .art{color:rgba(255,140,110,.55)}
+.tile.ph.tall,.tile.ph.wide{grid-column:auto;grid-row:auto}
 /* review cards */
 .bento{grid-template-columns:repeat(3,1fr);grid-auto-rows:auto}
 .tile.big,.tile.wide,.tile.tall{grid-column:auto;grid-row:auto}
@@ -277,17 +282,14 @@ footer a{color:var(--gold)}
  <div class="rev-head rv"><div><div class="eyebrow">Google reviews</div><h2>What members<br><span class="gold">say.</span></h2></div>
   <a class="btn sec" href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">All reviews on Google →</a></div>
  <div class="bento" id="bento" data-v="a">
-<div class="tile stat gl"><span class="stars">★★★★★</span><div><div class="n gold">4.8</div><span class="s">Google rating</span></div></div>
+<div class="tile stat gl sx"><svg class="art" viewBox="0 0 300 200" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="translate(196 22) scale(2.6)"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></g><g transform="translate(246 118) scale(1.2) rotate(14 12 12)"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></g><g transform="translate(196 140) scale(.9) rotate(-12 12 12)"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></g><path d="M262 40l12-10M270 58l16-2M256 22l4-14"/></svg><div><div class="n gold">4.8</div><span class="s">Google rating</span></div></div>
+<div class="tile stat sx"><svg class="art" viewBox="0 0 300 200" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M178 30h92a12 12 0 0 1 12 12v50a12 12 0 0 1-12 12h-52l-22 20v-20h-18a12 12 0 0 1-12-12V42a12 12 0 0 1 12-12z"/><path d="M196 56h72M196 74h46"/><path d="M40 20l8 12-14-2 10 10M96 34l5 9M70 52l-9 7"/><g transform="translate(206 140)"><rect x="0" y="10" width="10" height="26" rx="2"/><rect x="12" y="4" width="8" height="38" rx="2"/><path d="M20 23h30"/><rect x="50" y="4" width="8" height="38" rx="2"/><rect x="60" y="10" width="10" height="26" rx="2"/></g></svg><div><div class="n">911</div><span class="s">Google reviews</span></div></div>
+<div class="tile ph tall"><img loading="lazy" src="func.jpg" alt=""></div>
 <div class="tile rc"><div class="stars">★★★★★</div><p class="q sm">I&#x27;ve had a really good experience at this gym! The gym is well-maintained and has almost all the equipment you need for a good workout.
 
 A special mention to the trainer, Anirban sir, who is genuinely kind, supportive, and dedicated. He keeps track of our weight and diet and makes sure we follow a proper workout routine, starting with warm-ups, followed by exercises, and ending with cool-down stretches. The cool-down session especially helps with post-workout relaxation and recovery.
 
 Overall, a great place to work out with a supportive trainers and a positive environment. Definitely recommended!</p><div class="who"><img class="av" src="av/a1.jpg" alt="" loading="lazy"><div class="nm"><b>Chinmayee Menge</b><em>3 weeks ago on Google</em></div></div><a href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">Read on Google →</a></div>
-<div class="tile ph tall"><img loading="lazy" src="func.jpg" alt=""></div>
-<div class="tile stat"><div class="n">911</div><span class="s">Google reviews</span></div>
-<div class="tile stat"><div class="n">834</div><span class="s">five-star reviews out of 911</span><div class="bar"><i></i></div></div>
-<div class="tile ph wide"><img loading="lazy" src="floor.jpg" alt=""></div>
-<div class="tile ph "><img loading="lazy" src="cardio.jpg" alt=""></div>
 <div class="tile rc"><div class="stars">★★★★★</div><p class="q sm">Really a great and friendly gym! The atmosphere is positive, comfortable, and welcoming. A special mention to our trainer, Mr. Arjun Sir, who is one of the best trainers I’ve come across. He is supportive, motivating, and always guides us with the right techniques and workouts.
 
 Highly recommended for anyone looking for a friendly environment, good training, and genuine support on their fitness journey! 💪✨.
@@ -295,28 +297,13 @@ A new routine added to my daily basis🤩</p><div class="who"><img class="av" sr
 <div class="tile rc"><div class="stars">★★★★★</div><p class="q">Just started at Shree Samarth Gym and having a great experience! The gym is quite good, well-maintained with good equipment. Special mention to the trainer Anirban sir - he is helpful, knowledgeable and always ready to guide you with proper form.</p><div class="who"><img class="av" src="av/a3.jpg" alt="" loading="lazy"><div class="nm"><b>Sreya Saini</b><em>4 weeks ago on Google</em></div></div><a href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">Read on Google →</a></div>
 <div class="tile rc"><div class="stars">★★★★★</div><p class="q">A new routine  started with a goal to acheive a fit and strong body. For that we  have got a super trainer Arjun sir. I am really greatful to join this gym and getting a dedicated trainer like arjun sir for inspiring me to achieve my goal and become a stronger women.</p><div class="who"><img class="av" src="av/a4.jpg" alt="" loading="lazy"><div class="nm"><b>arya pillai</b><em>2 months ago on Google</em></div></div><a href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">Read on Google →</a></div>
 <div class="tile rc"><div class="stars">★★★★★</div><p class="q">Really happy with this gym! The atmosphere is very friendly and comfortable, and everyone is supportive. A special mention to our trainer, Arjun Sir, he is really good, patient, and always motivates and guides us properly. He makes workouts more enjoyable and keeps us motivated to stay consistent. Overall, a great place to work out! 💪😊</p><div class="who"><img class="av" src="av/a5.jpg" alt="" loading="lazy"><div class="nm"><b>Gaurigarima Nair</b><em>2 months ago on Google</em></div></div><a href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">Read on Google →</a></div>
-<div class="tile ph "><img loading="lazy" src="smith.jpg" alt=""></div>
 <div class="tile rc"><div class="stars">★★★★★</div><p class="q">I would recommend if you want to Join Gym you must Visit Shree Samarth Gym. Its is recommended that Trainer Yash More is very good at training. Whatever you want muscle gain or loss he will train you accordingly and will take care of your Diet Plan and keep taking follow up from you.
 
 Once you visit this Gym I would highly recommend you that you must take training from Yash More (Trainer)</p><div class="who"><img class="av" src="av/a6.jpg" alt="" loading="lazy"><div class="nm"><b>Ujwal Bagde</b><em>4 weeks ago on Google</em></div></div><a href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">Read on Google →</a></div>
-<div class="tile stat gl"><div class="n gold">91%</div><span class="s">of Google reviews are five-star</span></div>
- </div>
-</div></section>
-
-<section id="visit" data-label="Visit"><div class="wrap visit">
- <div>
-  <div class="eyebrow rv">Find us</div><h2 class="rv" style="--d:100">Come<br><span class="gold">train.</span></h2>
-  <div class="info rv" style="--d:200">
-   <div><small><svg class="ic" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /> <circle cx="12" cy="10" r="3" /></svg>Address</small><p>Shree Sidhivinayak Enclave, Shop No. 6, 7, 8, near D.A.V. Public School, Sector 9, New Panvel East, Panvel, Maharashtra 410206</p></div>
-   <div><small><svg class="ic" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /> <path d="M12 6v6l4 2" /></svg>Hours</small><p>Mon to Sat: 5:30 AM to 11 PM<br>Sunday: 5:30 AM to 9 PM<br><span style="color:var(--mut);font-size:13px">Call to confirm before you visit.</span></p></div>
-   <div><small><svg class="ic" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg>Phone</small><p><a href="tel:+919833769885">098337 69885</a></p></div>
-  </div>
-  <div class="rv" style="--d:300;display:flex;gap:12px;flex-wrap:wrap"><a class="btn pri" href="tel:+919833769885"><svg class="ic" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg>Call now</a><a class="btn sec" href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener"><svg class="ic" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11" /></svg>Directions</a></div>
- </div>
- <div class="mapbox rv" style="--d:150" id="mapbox">
-  <svg id="map" preserveAspectRatio="xMidYMid meet"></svg>
-  <div class="pin" id="pin"><a class="flag" href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">Shree Samarth Gym ↗</a><div class="stem"></div><div class="foot"></div></div>
   <div class="credit">Map data © OpenStreetMap contributors (simplified)</div>
+<div class="tile ph wide"><img loading="lazy" src="floor.jpg" alt=""></div>
+<div class="tile ph "><img loading="lazy" src="cardio.jpg" alt=""></div>
+<div class="tile ph "><img loading="lazy" src="smith.jpg" alt=""></div>
  </div>
 </div></section>
 
