@@ -40,7 +40,7 @@ nav .call:hover{transform:scale(1.05)}
 #home{min-height:100vh;padding:0;display:flex;align-items:center;overflow:hidden;background:radial-gradient(60% 55% at 68% 45%,rgba(242,182,50,.16),transparent 70%),var(--bg)}
 .hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(70% 70% at 60% 45%,#000,transparent);-webkit-mask-image:radial-gradient(70% 70% at 60% 45%,#000,transparent)}
 .hero-txt{position:absolute;z-index:1;left:0;right:0;top:50%;transform:translateY(-52%)}
-.hero-txt h1{font-size:clamp(54px,9.4vw,150px);max-width:900px}
+.hero-txt h1{font-size:clamp(48px,min(9.4vw,16vh),150px);max-width:900px}
 .hero-txt h1 .w{display:block;overflow:hidden;padding-bottom:.16em;margin-bottom:-.1em}
 .hero-txt h1 .w>span{display:inline-block;padding-bottom:.1em;transform:translateY(110%);animation:rise 1.3s var(--ease) both;animation-delay:calc(var(--i)*140ms + 600ms)}
 @keyframes rise{to{transform:none}}
