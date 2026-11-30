@@ -123,12 +123,15 @@ nav .call:hover{transform:scale(1.05)}
 .gal div:hover img{transform:scale(1.06)}
 #photos{padding-bottom:40px}
 /* reviews 6-col grid */
-.bento{grid-template-columns:repeat(6,1fr)!important}
-.bento>.tile{grid-column:span 2!important;grid-row:auto!important}
-.bento>.tile.rc:nth-last-child(-n+2){grid-column:span 3!important}
+.bento{grid-template-columns:repeat(3,1fr)!important;grid-auto-rows:minmax(100px,auto)!important;grid-auto-flow:row!important}
+.bento>.tile{grid-column:auto!important;grid-row:auto!important}
+.bento>.tile.rc{grid-row:span 2!important}
+.bento>.tile.sx{min-height:0!important;grid-column:1!important;grid-row:span 3!important}
+.bento>.tile.sx:nth-child(1){grid-row:1/span 3!important}
+.bento>.tile.sx:nth-child(2){grid-row:4/span 3!important}
 @media(max-width:860px){
  .gal{grid-template-columns:1fr 1fr;gap:10px}.gal div{border-radius:16px}
- .bento{grid-template-columns:1fr!important}.bento>.tile,.bento>.tile.rc:nth-last-child(-n+2){grid-column:auto!important}
+ .bento{grid-template-columns:1fr 1fr!important;grid-auto-rows:auto!important}.bento>.tile,.bento>.tile.sx:nth-child(n){grid-column:auto!important;grid-row:auto!important}.bento>.tile.rc{grid-column:1/-1!important;grid-row:auto!important}.bento>.tile.sx{min-height:190px!important}.bento>.tile.sx .n{font-size:clamp(40px,13vw,64px)}
  footer{padding:18px 0 20px!important;font-size:11.5px!important}footer .wrap{padding:0 20px}
  .pcard{transform-style:flat!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.2),0 20px 40px -24px rgba(0,0,0,.9)!important}
  .pcard.hot{box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 24px 50px -28px rgba(230,59,46,.5)!important}
@@ -159,7 +162,7 @@ nav .call:hover{transform:scale(1.05)}
 #bento[data-v=a] .rc .stars{order:1}#bento[data-v=a] .rc .q{order:2}
 @media(max-width:900px){.bento{grid-template-columns:1fr 1fr}}
 @media(max-width:860px){.tile.rc,.tile.stat,.tile.ph{grid-column:auto!important;grid-row:auto!important}}
-@media(max-width:600px){.bento{grid-template-columns:1fr!important}.tile.rc{padding:20px}}
+@media(max-width:600px){.tile.rc{padding:20px}}
 
 .tile.ph{padding:0}.tile.ph img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;transition:transform 1.4s var(--ease)}
 .tile.ph:hover img{transform:scale(1.07)}
