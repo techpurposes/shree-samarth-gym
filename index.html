@@ -123,12 +123,8 @@ nav .call:hover{transform:scale(1.05)}
 .gal div:hover img{transform:scale(1.06)}
 #photos{padding-bottom:40px}
 /* reviews 6-col grid */
-.bento{grid-template-columns:repeat(3,1fr)!important;grid-auto-rows:minmax(100px,auto)!important;grid-auto-flow:row!important}
+.bento{grid-template-columns:repeat(3,1fr)!important;grid-auto-rows:auto!important}
 .bento>.tile{grid-column:auto!important;grid-row:auto!important}
-.bento>.tile.rc{grid-row:span 2!important}
-.bento>.tile.sx{min-height:0!important;grid-column:1!important;grid-row:span 3!important}
-.bento>.tile.sx:nth-child(1){grid-row:1/span 3!important}
-.bento>.tile.sx:nth-child(2){grid-row:4/span 3!important}
 @media(max-width:860px){
  .gal{grid-template-columns:1fr 1fr;gap:10px}.gal div{border-radius:16px}
  .bento{grid-template-columns:1fr 1fr!important;grid-auto-rows:auto!important}.bento>.tile,.bento>.tile.sx:nth-child(n){grid-column:auto!important;grid-row:auto!important}.bento>.tile.rc{grid-column:1/-1!important;grid-row:auto!important}.bento>.tile.sx{min-height:190px!important}.bento>.tile.sx .n{font-size:clamp(40px,13vw,64px)}
@@ -307,17 +303,10 @@ footer a{color:var(--gold)}
  </div>
 </div></section>
 
-<section id="photos"><div class="wrap">
- <div class="rv gal-head"><div class="eyebrow">Photos</div><h2>See the <span class="gold">floor.</span></h2></div>
- <div class="gal"><div class="rv"><img loading="lazy" src="func.jpg" alt="Shree Samarth Gym"></div><div class="rv"><img loading="lazy" src="floor.jpg" alt="Shree Samarth Gym"></div><div class="rv"><img loading="lazy" src="cardio.jpg" alt="Shree Samarth Gym"></div><div class="rv"><img loading="lazy" src="smith.jpg" alt="Shree Samarth Gym"></div></div>
-</div></section>
-
 <section id="reviews" data-label="Reviews"><div class="wrap">
  <div class="rev-head rv"><div><div class="eyebrow">Google reviews</div><h2>What members<br><span class="gold">say.</span></h2></div>
   <a class="btn sec" href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">All reviews on Google →</a></div>
  <div class="bento" id="bento" data-v="a">
-<div class="tile stat gl sx"><svg class="art" viewBox="0 0 300 200" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="translate(196 22) scale(2.6)"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></g><g transform="translate(246 118) scale(1.2) rotate(14 12 12)"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></g><g transform="translate(196 140) scale(.9) rotate(-12 12 12)"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></g><path d="M262 40l12-10M270 58l16-2M256 22l4-14"/></svg><div><div class="n gold">4.8</div><span class="s">Google rating</span></div></div>
-<div class="tile stat sx"><svg class="art" viewBox="0 0 300 200" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M178 30h92a12 12 0 0 1 12 12v50a12 12 0 0 1-12 12h-52l-22 20v-20h-18a12 12 0 0 1-12-12V42a12 12 0 0 1 12-12z"/><path d="M196 56h72M196 74h46"/><path d="M40 20l8 12-14-2 10 10M96 34l5 9M70 52l-9 7"/><g transform="translate(206 140)"><rect x="0" y="10" width="10" height="26" rx="2"/><rect x="12" y="4" width="8" height="38" rx="2"/><path d="M20 23h30"/><rect x="50" y="4" width="8" height="38" rx="2"/><rect x="60" y="10" width="10" height="26" rx="2"/></g></svg><div><div class="n">911</div><span class="s">Google reviews</span></div></div>
 <div class="tile rc"><div class="stars">★★★★★</div><p class="q sm">I&#x27;ve had a really good experience at this gym! The gym is well-maintained and has almost all the equipment you need for a good workout.
 
 A special mention to the trainer, Anirban sir, who is genuinely kind, supportive, and dedicated. He keeps track of our weight and diet and makes sure we follow a proper workout routine, starting with warm-ups, followed by exercises, and ending with cool-down stretches. The cool-down session especially helps with post-workout relaxation and recovery.
