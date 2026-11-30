@@ -274,6 +274,7 @@ footer a{color:var(--gold)}
 #gym .gym-top{margin-bottom:28px}
 #gym .gcard{will-change:transform,opacity;transition:none!important;opacity:0;transform-origin:50% 50%}
 #gym .gcard.rv{transition:none}
+#gym.done{height:auto!important}#gym.done>.wrap{position:relative!important;height:auto!important;padding-top:90px;padding-bottom:40px}
 #gym .cards{padding-bottom:70px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.tile{opacity:1;transform:none}.hero-txt h1 .w>span,.hero-sub,.hero-cta,.badge{opacity:1;transform:none}}
@@ -432,13 +433,14 @@ document.querySelectorAll('.tile').forEach((t,i)=>{const d=dirs[i%dirs.length];t
 (function(){const sec=document.getElementById('gym'),wrap=sec.querySelector('.wrap'),cards=[...sec.querySelectorAll('.gcard')];
 let on=false,geo=[];
 const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
-function measure(){on=innerWidth>861;if(!on){cards.forEach(c=>{c.style.transform='';c.style.opacity='';c.style.zIndex=''});return}
+function measure(){if(done)return;on=innerWidth>861;if(!on){cards.forEach(c=>{c.style.transform='';c.style.opacity='';c.style.zIndex=''});return}
 cards.forEach(c=>{c.style.transform='none'});const wr=wrap.getBoundingClientRect();
 geo=cards.map((c,i)=>{const r=c.getBoundingClientRect();const ty=[0,46,8,54][i],rot=[-2.5,2,-1.5,2.5][i];return{cx:r.left-wr.left+r.width/2,cy:r.top-wr.top+r.height/2,w:r.width,h:r.height,ty,rot,W:wr.width,H:wr.height}})}
-let tgt=0,cur=0,mx0=0,raf=0;function want(){const r=sec.getBoundingClientRect(),total=sec.offsetHeight-innerHeight;tgt=Math.min(1,Math.max(0,-r.top/total));mx0=Math.max(mx0,tgt)}
+let tgt=0,cur=0,mx0=0,raf=0,done=false;function want(){if(done)return;const r=sec.getBoundingClientRect(),total=sec.offsetHeight-innerHeight;tgt=Math.min(1,Math.max(0,-r.top/total));mx0=Math.max(mx0,tgt)}
 function upd(){if(!on)return;want();if(!raf)raf=requestAnimationFrame(tick)}
-function tick(){raf=0;cur+=(mx0-cur)*.07;if(Math.abs(mx0-cur)<.0004)cur=mx0;draw(cur);if(cur!==mx0)raf=requestAnimationFrame(tick)}
-function draw(p){cards.forEach((c,i)=>{const g=geo[i];if(!g)return;const st=.04+i*.225,q=Math.min(1,Math.max(0,(p-st)/.225));
+function tick(){raf=0;cur+=(mx0-cur)*.07;if(Math.abs(mx0-cur)<.0004)cur=mx0;draw(cur);if(cur!==mx0)raf=requestAnimationFrame(tick);else if(mx0>=.999&&!done)finish()}
+function finish(){const r=sec.getBoundingClientRect(),total=sec.offsetHeight-innerHeight,oldH=sec.offsetHeight;done=true;sec.classList.add('done');cards.forEach((c,i)=>{const g=geo[i];c.style.transform=g?`translate(0px,${g.ty}px) rotate(${g.rot}deg)`:'';c.style.opacity=1;c.style.zIndex=''});const d=oldH-sec.offsetHeight;const comp=r.top<=-total?d:(r.top<=0?-r.top:0);if(comp)scrollTo({top:scrollY-comp,behavior:'instant'})}
+function draw(p){if(done)return;cards.forEach((c,i)=>{const g=geo[i];if(!g)return;const st=.04+i*.225,q=Math.min(1,Math.max(0,(p-st)/.225));
 const S=Math.min(g.H*.78/g.h,g.W*.52/g.w),mx=g.W/2,my=g.H/2+34;let x,y,s,o,rot;
 if(q<=0){o=0;x=mx-g.cx;y=my-g.cy;s=S*.55;rot=0}
 else if(q<.3){const t=ease(q/.3);o=Math.min(1,t*1.6);s=S*(.55+.45*t);x=mx-g.cx;y=my-g.cy;rot=0}
