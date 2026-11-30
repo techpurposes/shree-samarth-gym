@@ -17,7 +17,7 @@ h1,h2,h3,.disp{font-family:'Anton',Impact,sans-serif;font-weight:400;text-transf
 .mono,.eyebrow,.btn,nav a.l,.meta small,.info small,.tag,.cap,.credit{font-family:'JetBrains Mono',ui-monospace,monospace}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1240px;margin:0 auto;padding:0 32px}
-section{position:relative;padding:110px 0}
+section{position:relative;padding:96px 0}
 .gold{color:var(--gold)}
 .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);font-weight:500;display:flex;gap:12px;align-items:center;padding-top:14px;border-top:1px solid var(--line);margin-bottom:26px}
 .eyebrow b{color:var(--gold);font-weight:500}
@@ -158,9 +158,9 @@ footer a{color:var(--gold)}
 .rail .fill{position:absolute;left:0;top:0;width:1px;height:0;background:var(--gold)}
 .rail a{position:absolute;left:0;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;border:1px solid #6a6a6a;background:var(--bg);transition:border-color .4s}
 .rail a span{position:absolute;right:20px;top:50%;transform:translateY(-50%) translateX(8px);font:500 11px 'JetBrains Mono';letter-spacing:.1em;text-transform:uppercase;color:var(--mut);opacity:0;white-space:nowrap;transition:.35s var(--ease);pointer-events:none}
-.rail a:hover span,.rail a.on span{opacity:1;transform:translateY(-50%)}
+.rail a:hover span{opacity:1;transform:translateY(-50%)}
 .rail a.on{border-color:var(--gold);transition-delay:.5s}
-.rail a.on span{color:var(--gold)}
+
 .ball{position:absolute;left:0;top:0;width:13px;height:13px;margin:-6.5px 0 0 -6.5px;border-radius:50%;background:var(--gold);transition:top .9s cubic-bezier(.5,0,.9,.35);z-index:2}
 .ball.land{animation:land .6s var(--ease)}
 @keyframes land{0%{transform:scale(1.5,.6)}40%{transform:scale(.8,1.3)}100%{transform:none}}
