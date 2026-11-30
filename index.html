@@ -247,6 +247,18 @@ footer a{color:var(--gold)}
  .tile{padding:20px;border-radius:22px}.tile.big{grid-column:span 2;grid-row:span 1}.tile.wide{grid-column:span 2}.tile.tall{grid-row:span 1}
  .rail{right:8px;height:200px}.rail a span{display:none}
 }
+
+@media(min-width:861px){
+.pcard{--mx:50%;--my:0%;--x:0;--y:0;will-change:transform;transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s,border-color .35s}
+.pcard:before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;opacity:0;transition:opacity .35s;background:radial-gradient(380px circle at var(--mx) var(--my),rgba(255,255,255,.2),rgba(255,255,255,.06) 38%,transparent 65%)}
+.pcard.hot:before{background:radial-gradient(420px circle at var(--mx) var(--my),rgba(255,150,100,.42),rgba(230,59,46,.14) 40%,transparent 68%)}
+.pcard.hv:before{opacity:1}
+.pcard.hv{box-shadow:inset 0 1px 0 rgba(255,255,255,.3),calc(var(--x)*-34px) calc(var(--y)*-34px + 34px) 70px -26px rgba(0,0,0,.95)}
+.pcard.hot.hv{border-color:rgba(255,150,110,.8);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),calc(var(--x)*-40px) calc(var(--y)*-40px + 34px) 80px -24px rgba(230,59,46,.7),0 0 60px -10px rgba(255,110,70,.35)}
+.pcard:not(.hot).hv{border-color:rgba(255,255,255,.32)}
+.pcard .btn.go{transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.pcard.hv .btn.go{transform:scale(1.04)}
+}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.tile{opacity:1;transform:none}.hero-txt h1 .w>span,.hero-sub,.hero-cta,.badge{opacity:1;transform:none}}
 </style>
 </head>
@@ -359,7 +371,7 @@ document.querySelectorAll('.gcard button').forEach(b=>b.onclick=()=>{lbi.src=b.d
 lb.onclick=()=>lb.classList.remove('on');
 // tilt
 function tilt(el,max){if(matchMedia('(hover:none)').matches||innerWidth<861)return;el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform=`rotateY(${x*max}deg) rotateX(${-y*max}deg) translateZ(10px)`});el.addEventListener('pointerleave',()=>el.style.transform='')}
-document.querySelectorAll('.gcard .ph').forEach(e=>tilt(e,14));document.querySelectorAll('.pcard').forEach(e=>tilt(e,6));
+document.querySelectorAll('.gcard .ph').forEach(e=>tilt(e,14));document.querySelectorAll('.pcard').forEach(e=>{if(matchMedia("(hover:none)").matches||innerWidth<861)return;e.addEventListener('pointermove',ev=>{const r=e.getBoundingClientRect(),x=(ev.clientX-r.left)/r.width-.5,y=(ev.clientY-r.top)/r.height-.5;e.classList.add('hv');e.style.setProperty('--mx',(x+.5)*100+'%');e.style.setProperty('--my',(y+.5)*100+'%');e.style.setProperty('--x',x.toFixed(3));e.style.setProperty('--y',y.toFixed(3));e.style.transform=`perspective(1000px) rotateY(${x*11}deg) rotateX(${-y*11}deg) translate3d(${x*12}px,${y*12-6}px,0) scale(1.025)`});e.addEventListener('pointerleave',()=>{e.classList.remove('hv');e.style.transform=''})});
 // hero parallax
 const hi=document.getElementById('heroimg');
 addEventListener('pointermove',e=>{if(innerWidth<860)return;const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;hi.style.transform=`translate(${x*-22}px,${y*-12}px) rotateY(${x*4}deg)`});
