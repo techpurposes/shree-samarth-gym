@@ -187,10 +187,8 @@ footer{padding:50px 0 110px;border-top:1px solid var(--line);color:var(--mut);fo
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;line-height:1.6}
 footer a{color:var(--gold)}
 @media(min-width:861px){.badge{display:none!important}
-.ball{transition:top .9s cubic-bezier(.5,0,.9,.35),transform 1.8s cubic-bezier(.22,1,.36,1),box-shadow 1.8s ease}
-.rail a:first-of-type{transition:border-color .4s,transform 1.8s cubic-bezier(.22,1,.36,1)}
-.rail.intro .ball{transform:translateX(-46px) scale(1.55);box-shadow:0 0 30px 9px rgba(230,59,46,.85),0 0 70px 18px rgba(230,59,46,.35)}
-.rail.intro a:first-of-type{transform:translateX(-46px)}}
+.rail{transform-origin:100% 50%;transition:transform 1.8s cubic-bezier(.22,1,.36,1);will-change:transform}
+.rail.intro{transform:translate(-60px,-50%) scale(1.45)}}
 /* rail */
 .rail{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:60;height:300px;width:2px}
 .rail .line{position:absolute;left:0;top:0;bottom:0;width:2px;background:rgba(255,255,255,.12);border-radius:2px}
