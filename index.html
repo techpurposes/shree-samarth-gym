@@ -256,6 +256,14 @@ footer a{color:var(--gold)}
 .pcard.hv{box-shadow:inset 0 1px 0 rgba(255,255,255,.3),calc(var(--x)*-34px) calc(var(--y)*-34px + 34px) 70px -26px rgba(0,0,0,.95)}
 .pcard.hot.hv{border-color:rgba(255,150,110,.8);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),calc(var(--x)*-40px) calc(var(--y)*-40px + 34px) 80px -24px rgba(230,59,46,.7),0 0 60px -10px rgba(255,110,70,.35)}
 .pcard:not(.hot).hv{border-color:rgba(255,255,255,.32)}
+@property --x{syntax:"<number>";inherits:true;initial-value:0}
+@property --y{syntax:"<number>";inherits:true;initial-value:0}
+@media(min-width:861px){
+.pcard{transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s,border-color .35s,--x .45s ease-out,--y .45s ease-out}
+.pcard:before{display:none!important}
+.pcard:not(.hot){background:radial-gradient(120% 70% at calc(50% - var(--x)*55%) calc(-10% - var(--y)*45%),rgba(255,255,255,calc(.16 + var(--x)*var(--x)*.1 + var(--y)*-.12)),transparent 55%),linear-gradient(calc(155deg + var(--x)*40deg),#3a3331 0%,#171313 45%,#2a2121 100%)}
+.pcard.hot{background:radial-gradient(90% 60% at calc(80% - var(--x)*70%) calc(0% - var(--y)*50%),rgba(255,110,70,calc(.55 + var(--y)*-.2 + var(--x)*-.12)),transparent 60%),radial-gradient(60% 50% at calc(5% - var(--x)*30%) 60%,rgba(255,255,255,calc(.05 + var(--x)*.08)),transparent 70%),linear-gradient(calc(155deg + var(--x)*40deg),#4a2a24 0%,#1a1110 48%,#341d19 100%)}
+}
 .pcard .btn.go{transition:transform .35s cubic-bezier(.22,1,.36,1)}
 .pcard.hv .btn.go{transform:scale(1.04)}
 }
@@ -270,10 +278,10 @@ footer a{color:var(--gold)}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.tile{opacity:1;transform:none}.hero-txt h1 .w>span,.hero-sub,.hero-cta,.badge{opacity:1;transform:none}}
 </style>
-</head>
+<link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"></head>
 <body>
 <nav>
- <a class="logo" href="#home">Shree <b>Samarth</b> Gym</a>
+ <a class="logo" href="#home"><img src="logo.png" alt="" width="30" height="30" style="vertical-align:middle;margin:-4px 8px 0 -4px;border-radius:50%;mix-blend-mode:lighten">Shree <b>Samarth</b> Gym</a>
  <a class="l" href="#gym">The gym</a><a class="l" href="#plan">Plan</a><a class="l" href="#reviews">Reviews</a><a class="l" href="#visit">Visit</a>
  <a class="call" href="tel:+919833769885">Call now</a>
 </nav>
