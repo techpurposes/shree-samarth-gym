@@ -6,238 +6,214 @@
 <title>Shree Samarth Gym | New Panvel East</title>
 <meta name="description" content="Shree Samarth Gym, Sector 9, New Panvel East. Gym, CrossFit, cardio, zumba and aerobics. 4.8 on Google, 911 reviews.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0a0a0a;--card:#121212;--line:#262626;--gold:#f2b632;--tx:#eeebe3;--mut:#8f8b82;--ease:cubic-bezier(.22,1,.36,1);--snap:cubic-bezier(.7,0,.2,1)}
+:root{--bg:#080706;--card:#12100d;--line:rgba(255,255,255,.08);--gold:#f2b632;--gold2:#ffd77a;--tx:#f4efe6;--mut:#a79f92;--ease:cubic-bezier(.22,1,.36,1)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;background:var(--bg);overflow-x:hidden}
+@keyframes navm{from{opacity:0;transform:translateY(-30px)}}
 .plan>*,.visit>*,.gym-top>*{min-width:0}
-body{font-family:'Archivo',system-ui,sans-serif;color:var(--tx);background:var(--bg);overflow-x:hidden;-webkit-font-smoothing:antialiased}
-h1,h2,h3,.disp{font-family:'Anton',Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.005em;line-height:.92}
-.mono,.eyebrow,.btn,nav a.l,.meta small,.info small,.tag,.cap,.credit{font-family:'JetBrains Mono',ui-monospace,monospace}
+body{font-family:Inter,system-ui,sans-serif;color:var(--tx);background:var(--bg);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.disp{font-family:'Plus Jakarta Sans',Inter,sans-serif;font-weight:800;letter-spacing:-.03em;line-height:1.02}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
-section{position:relative;padding:96px 0}
-.gold{color:var(--gold)}
-.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);font-weight:500;display:flex;gap:12px;align-items:center;padding-top:14px;border-top:1px solid var(--line);margin-bottom:26px}
-.eyebrow b{color:var(--gold);font-weight:500}
-/* buttons */
-.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:10px;height:46px;padding:0 20px;border-radius:3px;font-weight:600;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;isolation:isolate;transition:color .3s var(--snap),transform .12s,border-color .3s;cursor:pointer}
-.btn:before{content:"";position:absolute;inset:0;z-index:-1;transform:translateY(101%);transition:transform .35s var(--snap)}
-.btn:hover:before{transform:none}
-.btn:active{transform:translateY(1px) scale(.985)}
-.btn i{font-style:normal;display:inline-block;transition:transform .35s var(--snap)}
-.btn:hover i{transform:translateX(4px)}
-.btn.pri{background:var(--gold);color:#0a0a0a}
-.btn.pri:before{background:var(--tx)}
-.btn.sec{border:1px solid #4a4741;color:var(--tx)}
-.btn.sec:before{background:var(--tx)}
-.btn.sec:hover{color:#0a0a0a;border-color:var(--tx)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+section{position:relative;padding:120px 0}
+.gold{background:linear-gradient(100deg,var(--gold2),var(--gold) 55%,#c98a10);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:600;display:flex;gap:10px;align-items:center}
+.eyebrow:before{content:"";width:28px;height:2px;background:var(--gold);box-shadow:0 0 12px var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 28px;border-radius:99px;font-weight:600;font-size:15px;transition:transform .4s var(--ease),box-shadow .4s var(--ease),background .3s;will-change:transform}
+.btn.pri{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#150f02;box-shadow:0 10px 30px -8px rgba(242,182,50,.6)}
+.btn.pri:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 18px 40px -8px rgba(242,182,50,.8)}
+.btn.sec{border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.04);backdrop-filter:blur(8px)}
+.btn.sec:hover{transform:translateY(-3px);border-color:var(--gold);background:rgba(242,182,50,.08)}
 /* reveal */
-.rv{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform 1s var(--ease);transition-delay:calc(var(--d,0)*1ms)}
+.rv{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease);transition-delay:calc(var(--d,0)*1ms)}
 .rv.in{opacity:1;transform:none}
 /* nav */
-nav{position:fixed;top:0;left:0;right:0;z-index:50;height:64px;display:flex;gap:4px;align-items:center;padding:0 32px;background:var(--bg);border-bottom:1px solid var(--line);animation:navin .9s var(--ease) .2s both}
-@keyframes navin{from{transform:translateY(-100%)}}
-@keyframes navm{from{transform:translateY(-100%)}}
-nav .logo{font-family:'Anton';text-transform:uppercase;font-size:20px;letter-spacing:.03em;margin-right:auto;white-space:nowrap}
-nav .logo b{color:var(--gold);font-weight:400}
-nav a.l{padding:8px 14px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);position:relative;transition:color .25s}
-nav a.l:after{content:"";position:absolute;left:14px;right:14px;bottom:3px;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--snap)}
-nav a.l:hover{color:var(--tx)}nav a.l:hover:after{transform:scaleX(1)}
-nav .btn{height:38px;padding:0 16px;margin-left:12px;font-size:12px}
+nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:50;display:flex;gap:6px;align-items:center;padding:8px 10px 8px 22px;border-radius:99px;background:rgba(20,17,12,.6);backdrop-filter:blur(16px);border:1px solid var(--line);animation:navin 1.2s var(--ease) .3s both}
+@keyframes navin{from{opacity:0;transform:translate(-50%,-30px)}}
+nav .logo{font-family:'Plus Jakarta Sans';font-weight:800;margin-right:14px;font-size:15px;white-space:nowrap}
+nav .logo b{color:var(--gold)}
+nav a.l{padding:9px 14px;border-radius:99px;font-size:14px;color:var(--mut);transition:.3s}
+nav a.l:hover{color:var(--tx);background:rgba(255,255,255,.06)}
+nav .call{white-space:nowrap;background:var(--gold);color:#150f02;padding:10px 18px;border-radius:99px;font-weight:600;font-size:14px;margin-left:6px;transition:.3s}
+nav .call:hover{transform:scale(1.05)}
 /* hero */
-#home{min-height:100vh;min-height:100svh;padding:0;display:flex;flex-direction:column;overflow:hidden}
-.hero-main{position:relative;flex:1;display:flex;align-items:center;padding-top:64px}
-.hero-txt{position:relative;z-index:3;width:100%}
-.hero-txt h1{font-size:clamp(64px,min(11vw,17vh),210px)}
-.hero-txt h1 .w{display:block;overflow:hidden;padding-bottom:.04em}
-.hero-txt h1 .w>span{display:inline-block;transform:translateY(110%);animation:rise 1.1s var(--ease) both;animation-delay:calc(var(--i)*120ms + 500ms)}
+#home{min-height:100vh;padding:0;display:flex;align-items:center;overflow:hidden;background:radial-gradient(60% 55% at 68% 45%,rgba(242,182,50,.16),transparent 70%),var(--bg)}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(70% 70% at 60% 45%,#000,transparent);-webkit-mask-image:radial-gradient(70% 70% at 60% 45%,#000,transparent)}
+.hero-txt{position:absolute;z-index:1;left:0;right:0;top:50%;transform:translateY(-52%)}
+.hero-txt h1{font-size:clamp(48px,min(9.4vw,16vh),150px);max-width:900px}
+.hero-txt h1 .w{display:block;overflow:hidden;padding-bottom:.16em;margin-bottom:-.1em}
+.hero-txt h1 .w>span{display:inline-block;padding-bottom:.1em;transform:translateY(110%);animation:rise 1.3s var(--ease) both;animation-delay:calc(var(--i)*140ms + 600ms)}
 @keyframes rise{to{transform:none}}
-.hero-img{position:absolute;right:max(1vw,0px);bottom:0;height:calc(100% - 20px);z-index:2;pointer-events:none;transform-origin:50% 100%;animation:imgin 1.6s var(--ease) .2s both;filter:grayscale(1) contrast(1.35) brightness(.9);mix-blend-mode:lighten;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22%);mask-image:linear-gradient(90deg,transparent 0,#000 22%)}
-#heroimg.ha{filter:grayscale(1) brightness(2.3) contrast(1.15)}
-#heroimg.hb{filter:grayscale(1) contrast(1.2) brightness(.95)}
-#heroimg.hc{filter:grayscale(1) brightness(.62) contrast(1.5);-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 30%,#000 80%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 30%,#000 80%,transparent 100%)}
-@keyframes imgin{from{opacity:0;transform:translateX(50px)}}
-.hero-sub{max-width:360px;margin-top:20px;color:#c9c5bb;font-size:16px;line-height:1.5;opacity:0;animation:fadeup .9s var(--ease) 1.2s both}
-.hero-cta{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap;opacity:0;animation:fadeup .9s var(--ease) 1.35s both}
-@keyframes fadeup{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
-.meta{position:relative;z-index:4;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);background:var(--bg);animation:fadeup .9s var(--ease) 1.6s both}
-.meta>div{padding:20px 32px;border-right:1px solid var(--line)}
-.meta>div:last-child{border:0}
-.meta small{display:block;color:var(--mut);font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
-.meta b{font-weight:600;font-size:16px}
-.meta .big{font-family:'Anton';font-weight:400;font-size:26px;letter-spacing:.02em;color:var(--gold)}
-.stars{color:var(--gold);letter-spacing:3px;font-size:13px}
-/* ticker */
-.ticker{border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:16px 0;background:var(--gold);color:#0a0a0a}
-.ticker div{display:inline-flex;gap:34px;padding-right:34px;animation:tick 28s linear infinite;font-family:'Anton';text-transform:uppercase;font-size:26px;letter-spacing:.03em}
-.ticker span:nth-child(even){opacity:.45}
-@keyframes tick{to{transform:translateX(-50%)}}
-.ticker .tk{display:inline-flex;animation:none}
+.hero-img{position:absolute;right:max(2vw,0px);bottom:0;height:96vh;max-height:1000px;z-index:2;mix-blend-mode:screen;pointer-events:none;transform-origin:50% 100%;animation:imgin 2s var(--ease) .2s both;filter:contrast(1.45) brightness(.8);mask-image:radial-gradient(ellipse 62% 58% at 50% 48%,#000 45%,transparent 100%);-webkit-mask-image:radial-gradient(ellipse 62% 58% at 50% 48%,#000 45%,transparent 100%);will-change:transform}
+@keyframes imgin{from{opacity:0;transform:translateY(40px) scale(.96)}}
+.hero-sub{position:relative;z-index:3;max-width:430px;margin-top:34px;color:#cfc7b8;font-size:17px;line-height:1.55;opacity:0;animation:fadeup 1.1s var(--ease) 1.4s both}
+.hero-cta{position:relative;z-index:3;display:flex;gap:14px;margin-top:30px;flex-wrap:wrap;opacity:0;animation:fadeup 1.1s var(--ease) 1.6s both}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.badge{position:absolute;z-index:4;right:9vw;bottom:14vh;padding:16px 22px;border-radius:20px;background:rgba(18,15,10,.7);backdrop-filter:blur(14px);border:1px solid rgba(242,182,50,.35);box-shadow:0 20px 50px -15px rgba(242,182,50,.35);animation:fadeup 1s var(--ease) 2s both,float 5s ease-in-out 3s infinite}
+.badge b{font-family:'Plus Jakarta Sans';font-size:34px;font-weight:800}
+.badge small{display:block;color:var(--mut);font-size:13px;margin-top:2px}
+.stars{color:var(--gold);letter-spacing:3px;font-size:14px}
+@keyframes float{50%{transform:translateY(-10px)}}
+.scrollhint{position:absolute;left:28px;bottom:26px;z-index:4;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--mut);writing-mode:vertical-rl;animation:fadeup 1s 2.2s both}
+.hero-fade{position:absolute;left:0;right:0;bottom:0;height:22vh;background:linear-gradient(transparent,var(--bg));z-index:3;pointer-events:none}
 /* gym */
-.gym-top{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:end;margin-bottom:60px}
-h2{font-size:clamp(48px,7.4vw,110px)}
-.gym-top p{color:var(--mut);font-size:17px;line-height:1.55;max-width:400px}
-.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;perspective:1400px;padding-bottom:40px}
-.gcard{position:relative;transition:transform .8s var(--ease)}
-.gcard:nth-child(even){margin-top:44px}
-.gcard .ph{aspect-ratio:3/4.2;overflow:hidden;position:relative;border-radius:3px;transition:transform .5s var(--ease);transform-style:preserve-3d;will-change:transform;background:#111;clip-path:inset(0 0 0 0)}
-.gcard .ph img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.1);transition:transform 1.1s var(--ease),filter .6s}
-.gcard:hover .ph img{transform:scale(1.07);filter:none}
-.gcard .cap{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
-.gcard .cap span{color:var(--mut)}
-.gcard h3{font-family:'Archivo';font-size:15px;font-weight:700;text-transform:none;letter-spacing:0;line-height:1.2;margin-top:8px}
-.gcard button{background:none;border:0;color:var(--gold);font:500 12px 'JetBrains Mono';letter-spacing:.08em;text-transform:uppercase;cursor:pointer;padding:0;display:inline-flex;gap:6px}
-.gcard button i{font-style:normal;display:inline-block;transition:transform .35s var(--snap)}
-.gcard button:hover i{transform:translateX(5px)}
-.lb{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.94);display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .35s}
+.gym-top{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:70px}
+.gym-top h2{font-size:clamp(40px,5.6vw,78px);margin-top:18px}
+.gym-top p{color:var(--mut);font-size:17px;line-height:1.6;max-width:440px;border-left:3px solid var(--gold);padding-left:20px;box-shadow:-8px 0 20px -12px var(--gold)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chips span{padding:8px 16px;border:1px solid var(--line);border-radius:99px;font-size:13px;color:#d9d1c2;background:rgba(255,255,255,.03);transition:.3s}
+.chips span:hover{border-color:var(--gold);color:var(--gold)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;perspective:1400px;padding-bottom:50px}
+.gcard{--ty:0px;--r:0deg;position:relative;transform:translateY(var(--ty)) rotate(var(--r));transition:transform .8s var(--ease)}
+.gcard:nth-child(1){--ty:0px;--r:-2.5deg}.gcard:nth-child(2){--ty:46px;--r:2deg}.gcard:nth-child(3){--ty:8px;--r:-1.5deg}.gcard:nth-child(4){--ty:54px;--r:2.5deg}
+.gcard .ph{aspect-ratio:3/4.3;border-radius:28px;overflow:hidden;position:relative;border:1px solid var(--line);box-shadow:0 30px 60px -25px #000;transition:transform .5s var(--ease),box-shadow .5s;transform-style:preserve-3d;will-change:transform}
+.gcard .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.gcard:hover .ph img{transform:scale(1.08)}
+.gcard .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(8,7,6,.7))}
+.gcard h3{font-size:20px;margin:20px 4px 6px;letter-spacing:-.02em}
+.gcard button{background:none;border:0;color:var(--gold);font:600 14px Inter;cursor:pointer;padding:4px;display:inline-flex;gap:8px;align-items:center}
+.gcard button i{display:inline-block;transition:transform .4s var(--ease);font-style:normal}
+.gcard button:hover i{transform:translateX(6px)}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.88);backdrop-filter:blur(10px);display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .4s}
 .lb.on{opacity:1;pointer-events:auto}
-.lb img{max-width:min(92vw,900px);max-height:88vh;transform:scale(.94);transition:transform .5s var(--ease)}
+.lb img{max-width:min(92vw,900px);max-height:88vh;border-radius:20px;transform:scale(.9);transition:transform .6s var(--ease)}
 .lb.on img{transform:none}
 /* plan */
 .plan{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
-.plan p.l{color:var(--mut);font-size:17px;line-height:1.55;max-width:400px;margin-top:22px}
-.pcard{position:relative;padding:36px;border-radius:3px;background:var(--card);border:1px solid var(--line);transform-style:preserve-3d;transition:transform .5s var(--ease),border-color .3s}
-.pcard:hover{border-color:var(--gold)}
-.pcard .tag{display:inline-block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;background:var(--gold);color:#0a0a0a;padding:5px 9px;border-radius:2px;font-weight:600}
-.pcard .price{white-space:nowrap;font-family:'Anton';font-size:clamp(54px,6vw,84px);text-transform:uppercase;line-height:1;margin:22px 0 6px}
-.pcard .price small{font-family:'JetBrains Mono';font-size:13px;color:var(--mut);letter-spacing:.06em}
+.plan h2{font-size:clamp(40px,5.6vw,78px);margin:18px 0 20px}
+.plan p.l{color:var(--mut);font-size:17px;line-height:1.6;max-width:420px}
+.pcard{position:relative;padding:44px;border-radius:32px;background:linear-gradient(160deg,#1a1610,#0d0b08);border:1px solid rgba(242,182,50,.3);box-shadow:0 40px 80px -30px rgba(242,182,50,.25),inset 0 1px 0 rgba(255,255,255,.08);transform-style:preserve-3d;transition:transform .5s var(--ease)}
+.pcard:before{content:"";position:absolute;inset:-1px;border-radius:32px;padding:1px;background:conic-gradient(from var(--a,0deg),transparent 60%,var(--gold),transparent);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:spin 6s linear infinite}
+@property --a{syntax:'<angle>';inherits:false;initial-value:0deg}
+@keyframes spin{to{--a:360deg}}
+.pcard .tag{display:inline-block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(242,182,50,.4);padding:6px 12px;border-radius:99px}
+.pcard .price{white-space:nowrap;font-family:'Plus Jakarta Sans';font-weight:800;font-size:clamp(40px,4.6vw,60px);letter-spacing:-.04em;margin:22px 0 4px}
+.pcard .price small{font-size:16px;color:var(--mut);font-weight:600;letter-spacing:0}
 .pcard .note{font-size:12.5px;color:var(--mut)}
-.pcard ul{list-style:none;margin:26px 0 28px;border-top:1px solid var(--line)}
-.pcard li{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid var(--line);font-size:15px}
-.pcard li:after{content:"+";color:var(--gold);font-family:'JetBrains Mono'}
-.pcard .btn{width:100%}
+.pcard ul{list-style:none;margin:28px 0 32px;display:grid;gap:14px}
+.pcard li{display:flex;gap:12px;align-items:center;color:#e6dfd0}
+.pcard li:before{content:"";width:20px;height:20px;border-radius:50%;background:var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-6.5' fill='none' stroke='%23150f02' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");flex:none;box-shadow:0 0 14px rgba(242,182,50,.5)}
+.pcard .btn{width:100%;justify-content:center}
 /* reviews */
-.rev-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:46px;flex-wrap:wrap}
-.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(200px,auto);grid-auto-flow:dense;gap:12px;perspective:1600px}
-.tile{position:relative;border-radius:3px;background:var(--card);border:1px solid var(--line);padding:26px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;
- opacity:0;transform:translate(var(--fx,0),var(--fy,60px)) rotate(var(--fr,0deg)) scale(.9);transition:opacity .8s var(--ease),transform 1.2s var(--ease),border-color .3s;transition-delay:calc(var(--d,0)*1ms)}
+.rev-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:50px;flex-wrap:wrap}
+.rev-head h2{font-size:clamp(40px,5.6vw,78px);margin-top:18px}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(210px,auto);grid-auto-flow:dense;gap:18px;perspective:1600px}
+.tile{position:relative;border-radius:28px;background:var(--card);border:1px solid var(--line);padding:30px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;
+ opacity:0;transform:translate(var(--fx,0),var(--fy,60px)) rotate(var(--fr,0deg)) scale(.85);transition:opacity .9s var(--ease),transform 1.3s var(--ease),border-color .4s,box-shadow .4s;transition-delay:calc(var(--d,0)*1ms)}
 .tile.in{opacity:1;transform:none}
-.tile:hover{border-color:var(--gold);transition-delay:0s}
+.tile:hover{border-color:rgba(242,182,50,.45);box-shadow:0 30px 60px -30px rgba(242,182,50,.35);transition-delay:0s}
 .tile.big{grid-column:span 2;grid-row:span 2}.tile.wide{grid-column:span 2}.tile.tall{grid-row:span 2}
-.tile.stat .n{font-family:'Anton';font-size:clamp(72px,8vw,128px);line-height:.88}
-.tile.stat span.s{font-family:'JetBrains Mono';color:var(--mut);font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-top:10px;display:block}
-.tile.gl{background:var(--gold);border-color:var(--gold);color:#0a0a0a}
-.tile.gl .gold,.tile.gl .stars{color:#0a0a0a}.tile.gl span.s{color:#3b2f0e}
-.bar{height:6px;background:#2a2a2a;overflow:hidden;margin-top:16px}
-.bar i{display:block;height:100%;width:0;background:var(--gold);transition:width 1.8s var(--ease) .5s}
+.tile.stat .n{font-family:'Plus Jakarta Sans';font-weight:800;font-size:clamp(56px,6.4vw,96px);letter-spacing:-.05em;line-height:.95}
+.tile.stat span.s{color:var(--mut);font-size:15px;margin-top:8px;display:block}
+.tile.gl{background:radial-gradient(90% 90% at 0 0,rgba(242,182,50,.28),var(--card) 70%)}
+.bar{height:8px;border-radius:9px;background:rgba(255,255,255,.08);overflow:hidden;margin-top:16px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));border-radius:9px;transition:width 2s var(--ease) .6s;box-shadow:0 0 14px var(--gold)}
 .tile.in .bar i{width:91.5%}
-.q{white-space:pre-line;font-size:15.5px;line-height:1.55;color:#e3dfd5}
+.q{white-space:pre-line;font-size:15.5px;line-height:1.6;color:#e6dfd0}
 .q.sm{font-size:14.5px}
-.who{display:flex;justify-content:space-between;align-items:flex-end;gap:10px;margin-top:20px;padding-top:14px;border-top:1px solid var(--line);font-size:14px}
-.who b{display:block;font-weight:700}.who em{font-style:normal;color:var(--mut);font-size:12px;font-family:'JetBrains Mono'}
-.who a{color:var(--gold);font:500 11.5px 'JetBrains Mono';letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;display:inline-flex;gap:6px;transition:gap .3s var(--snap)}
+.who{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:20px;font-size:13.5px}
+.who b{display:block;font-weight:600;color:var(--tx)}.who em{font-style:normal;color:var(--mut);font-size:12.5px}
+.who a{color:var(--gold);font-weight:600;white-space:nowrap;display:inline-flex;gap:6px;transition:.3s}
 .who a:hover{gap:11px}
-.tile.ph{padding:0}.tile.ph img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;filter:grayscale(1) contrast(1.1);transition:transform 1.2s var(--ease),filter .5s}
-.tile.ph:hover img{transform:scale(1.06);filter:none}
+.tile.ph{padding:0}.tile.ph img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;transition:transform 1.4s var(--ease)}
+.tile.ph:hover img{transform:scale(1.07)}
+.tile.ph:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 60%,rgba(8,7,6,.6))}
 /* visit */
-.visit{display:grid;grid-template-columns:.85fr 1.15fr;gap:50px;align-items:start}
-.visit h2{margin-bottom:30px}
-.info{margin-bottom:30px;border-top:1px solid var(--line)}
-.info div{display:grid;grid-template-columns:90px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
-.info small{color:var(--gold);font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding-top:3px}
-.info p{color:#d6d2c8;line-height:1.5;font-size:15px}
-.mapbox{position:relative;aspect-ratio:1.2;border-radius:3px;border:1px solid var(--line);background:#0d0d0d;overflow:hidden}
+.visit{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:center}
+.visit h2{font-size:clamp(40px,5vw,70px);margin:18px 0 30px}
+.info{display:grid;gap:22px;margin-bottom:34px}
+.info div{border-left:2px solid rgba(242,182,50,.5);padding-left:18px}
+.info small{display:block;color:var(--gold);font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;margin-bottom:5px}
+.info p{color:#d9d1c2;line-height:1.5;font-size:15.5px}
+.mapbox{position:relative;aspect-ratio:1.25;border-radius:32px;border:1px solid var(--line);background:radial-gradient(70% 70% at 55% 55%,#16120b,#0a0907);overflow:hidden;box-shadow:inset 0 0 80px rgba(0,0,0,.6)}
 #map{position:absolute;inset:0;width:100%;height:100%}
 #map .hx{transition:transform .5s var(--ease)}
-.pin{position:absolute;transform:translate(-50%,-100%);z-index:5;display:flex;flex-direction:column;align-items:center;animation:drop 1.2s cubic-bezier(.3,1.4,.5,1) .3s both}
+.pin{position:absolute;transform:translate(-50%,-100%);z-index:5;display:flex;flex-direction:column;align-items:center;animation:drop 1.4s cubic-bezier(.3,1.5,.5,1) .3s both}
 @keyframes drop{from{opacity:0;transform:translate(-50%,-340%)}}
-.flag{background:var(--gold);color:#0a0a0a;font:600 11.5px 'JetBrains Mono';letter-spacing:.06em;text-transform:uppercase;padding:9px 12px;border-radius:2px;white-space:nowrap;display:flex;gap:8px;align-items:center;transition:background .25s,transform .12s}
-.flag:hover{background:var(--tx)}.flag:active{transform:translateY(1px)}
-.stem{width:2px;height:38px;background:var(--gold)}
-.foot{width:10px;height:10px;border-radius:50%;background:var(--gold);margin-top:-1px;animation:pulse 2s infinite}
-@keyframes pulse{50%{transform:scale(1.5);opacity:.5}}
-.credit{position:absolute;right:12px;bottom:9px;font-size:10px;color:#6e6a62;z-index:6}
-footer{padding:44px 0 110px;border-top:1px solid var(--line);color:var(--mut);font-size:13px}
+.flag{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#150f02;font:800 13px 'Plus Jakarta Sans';padding:10px 16px;border-radius:12px 12px 12px 3px;white-space:nowrap;box-shadow:0 14px 30px -8px rgba(242,182,50,.7);display:flex;gap:8px;align-items:center;transition:transform .4s var(--ease);animation:sway 3.5s ease-in-out infinite;transform-origin:0 100%}
+.flag:hover{transform:scale(1.08) rotate(-2deg)}
+@keyframes sway{50%{transform:rotate(-2.5deg)}}
+.stem{width:3px;height:42px;background:linear-gradient(var(--gold),#7a5408);border-radius:2px}
+.foot{width:22px;height:9px;border-radius:50%;background:rgba(242,182,50,.55);filter:blur(2px);box-shadow:0 0 18px var(--gold);animation:pulse 2s infinite}
+@keyframes pulse{50%{transform:scale(1.6);opacity:.4}}
+.credit{position:absolute;right:14px;bottom:10px;font-size:10.5px;color:#7d7566;z-index:6}
+footer{padding:50px 0 110px;border-top:1px solid var(--line);color:var(--mut);font-size:13.5px}
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;line-height:1.6}
 footer a{color:var(--gold)}
 /* rail */
-.rail{position:fixed;right:20px;top:50%;transform:translateY(-50%);z-index:60;height:280px;width:1px}
-.rail .line{position:absolute;left:0;top:0;bottom:0;width:1px;background:#3a3a3a}
-.rail .fill{position:absolute;left:0;top:0;width:1px;height:0;background:var(--gold)}
-.rail a{position:absolute;left:0;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;border:1px solid #6a6a6a;background:var(--bg);transition:border-color .4s}
-.rail a span{position:absolute;right:20px;top:50%;transform:translateY(-50%) translateX(8px);font:500 11px 'JetBrains Mono';letter-spacing:.1em;text-transform:uppercase;color:var(--mut);opacity:0;white-space:nowrap;transition:.35s var(--ease);pointer-events:none}
-.rail a:hover span{opacity:1;transform:translateY(-50%)}
+.rail{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:60;height:300px;width:2px}
+.rail .line{position:absolute;left:0;top:0;bottom:0;width:2px;background:rgba(255,255,255,.12);border-radius:2px}
+.rail .fill{position:absolute;left:0;top:0;width:2px;height:0;background:linear-gradient(var(--gold2),var(--gold));box-shadow:0 0 12px var(--gold);border-radius:2px}
+.rail a{position:absolute;left:1px;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;border:2px solid rgba(255,255,255,.35);background:var(--bg);transition:border-color .4s,transform .4s}
+.rail a span{position:absolute;right:22px;top:50%;transform:translateY(-50%) translateX(8px);font-size:12px;color:var(--mut);opacity:0;white-space:nowrap;transition:.4s var(--ease);pointer-events:none}
+.rail a:hover span,.rail a.on span{opacity:1;transform:translateY(-50%)}
 .rail a.on{border-color:var(--gold);transition-delay:.5s}
-
-.ball{position:absolute;left:0;top:0;width:13px;height:13px;margin:-6.5px 0 0 -6.5px;border-radius:50%;background:var(--gold);transition:top .9s cubic-bezier(.5,0,.9,.35);z-index:2}
+.rail a.on span{color:var(--gold)}
+.ball{position:absolute;left:1px;top:0;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff3c9,var(--gold) 55%,#b87a08);box-shadow:0 0 18px 4px rgba(242,182,50,.75);transition:top .9s cubic-bezier(.5,0,.9,.35);z-index:2}
 .ball.land{animation:land .6s var(--ease)}
 @keyframes land{0%{transform:scale(1.5,.6)}40%{transform:scale(.8,1.3)}100%{transform:none}}
 .mbar{display:none}
 @media(max-width:860px){
- section{padding:64px 0}.wrap{padding:0 18px}
- nav{height:56px;padding:0 18px}nav a.l{display:none}nav .logo{font-size:18px}nav .btn{margin:0;height:36px}
- #home{min-height:100svh}
- .hero-main{align-items:flex-start;padding-top:96px}
- .hero-txt h1{font-size:clamp(64px,21vw,120px)}
- .hero-img{height:52%;right:-12vw;-webkit-mask-image:radial-gradient(ellipse 75% 85% at 62% 62%,#000 55%,transparent 100%);mask-image:radial-gradient(ellipse 75% 85% at 62% 62%,#000 55%,transparent 100%)}
- .hero-sub{font-size:15px;max-width:230px;margin-top:18px}
- .hero-cta{display:none}
- .meta{grid-template-columns:1fr 1fr}.meta{margin-bottom:54px}.meta>div{padding:14px 18px}.meta>div:nth-child(n+3){display:none}.meta b{font-size:14px}.meta .big{font-size:22px}
- .ticker{padding:12px 0}.ticker div{font-size:20px;gap:24px;padding-right:24px}
- .gym-top,.plan,.visit{grid-template-columns:1fr;gap:26px}
- .gym-top{margin-bottom:34px}
- h2{font-size:clamp(46px,15vw,72px)}
- .cards{grid-template-columns:1fr 1fr;gap:10px}.gcard:nth-child(even){margin-top:0}.gcard .ph{aspect-ratio:3/3.6}
- .gcard .cap{font-size:11px}.gcard .cap span{display:none}.gcard h3{font-size:14px}
- .bento{grid-template-columns:1fr 1fr;gap:8px;grid-auto-rows:minmax(130px,auto)}
- .tile{padding:18px}.tile.big,.tile.wide{grid-column:span 2}.tile.big,.tile.tall{grid-row:span 1}.tile.hm{display:none}
- .tile.stat .n{font-size:64px}
- .q{font-size:14.5px;display:-webkit-box;-webkit-line-clamp:8;-webkit-box-orient:vertical;overflow:hidden}
- .rev-head .btn{display:none}
- .rail{display:none}
- .pcard .price small{display:block;margin-top:6px}.pcard{padding:24px}.pcard .price{font-size:clamp(48px,15vw,70px)}
- .info div{grid-template-columns:70px 1fr}
- .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;animation:fadeup .9s 2s both}
- .mbar a{flex:1;display:flex;align-items:center;justify-content:center;height:54px;font:600 12.5px 'JetBrains Mono';letter-spacing:.08em;text-transform:uppercase}
- .mbar .c{background:var(--gold);color:#0a0a0a}.mbar .w{background:var(--bg);border-top:1px solid var(--line);color:var(--tx)}
- footer{padding-bottom:90px}
+ section{padding:80px 0}.wrap{padding:0 20px}
+ nav{top:10px;left:12px;right:12px;transform:none;animation:navm 1s var(--ease) .3s both;justify-content:space-between;padding:6px 8px 6px 16px}nav a.l{display:none}nav .logo{margin:0 10px 0 0}
+ .hero-txt{top:46%}.hero-txt h1{font-size:clamp(46px,14vw,80px)}
+ .hero-img{height:62vh;right:-14vw;opacity:.9}
+ .hero-sub{font-size:15px;max-width:280px}
+ .badge{right:14px;bottom:auto;top:96px;padding:10px 14px}.badge b{font-size:22px}
+ .scrollhint{display:none}
+ .gym-top,.plan,.visit{grid-template-columns:1fr;gap:30px}
+ .cards{grid-template-columns:1fr 1fr;gap:14px}.gcard:nth-child(n){--ty:0px}.gcard:nth-child(even){--ty:26px}
+ .gcard h3{font-size:16px}
+ .bento{grid-template-columns:1fr 1fr;gap:12px;grid-auto-rows:minmax(150px,auto)}
+ .tile{padding:20px;border-radius:22px}.tile.big{grid-column:span 2;grid-row:span 1}.tile.wide{grid-column:span 2}.tile.tall{grid-row:span 1}
+ .rail{right:8px;height:200px}.rail a span{display:none}
+ .pcard{padding:26px}.pcard .price{font-size:clamp(34px,10.5vw,50px)}
+ .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:70;gap:10px;animation:fadeup 1s 2.4s both}
+ .mbar a{flex:1;text-align:center;padding:15px;border-radius:99px;font-weight:600;font-size:15px;backdrop-filter:blur(12px)}
+ .mbar .c{background:var(--gold);color:#150f02}.mbar .w{background:rgba(20,17,12,.85);border:1px solid rgba(242,182,50,.5);color:var(--gold)}
 }
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.tile{opacity:1;transform:none}.hero-txt h1 .w>span,.hero-sub,.hero-cta,.meta{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.tile{opacity:1;transform:none}.hero-txt h1 .w>span,.hero-sub,.hero-cta,.badge{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 <nav>
  <a class="logo" href="#home">Shree <b>Samarth</b> Gym</a>
  <a class="l" href="#gym">The gym</a><a class="l" href="#plan">Plan</a><a class="l" href="#reviews">Reviews</a><a class="l" href="#visit">Visit</a>
- <a class="btn pri" href="tel:+919833769885">Call now</a>
+ <a class="call" href="tel:+919833769885">Call now</a>
 </nav>
 <div class="rail" id="rail"><div class="line"></div><div class="fill" id="fill"></div><div class="ball" id="ball"></div></div>
 
 <section id="home" data-label="Home">
- <div class="hero-main">
-  <div class="hero-txt"><div class="wrap">
-   <h1 class="disp"><span class="w"><span style="--i:0">Build a</span></span><span class="w"><span class="gold" style="--i:1">stronger</span></span><span class="w"><span style="--i:2">you.</span></span></h1>
-   <p class="hero-sub">Gym, CrossFit, cardio, zumba and aerobics in New Panvel East.</p>
-   <div class="hero-cta"><a class="btn pri" href="#reviews">See reviews <i>→</i></a><a class="btn sec" href="tel:+919833769885">Call now</a></div>
-  </div></div>
-  <img class="hero-img ha" id="heroimg" src="h_17924314.jpg" alt="Athlete portrait (placeholder photo)">
- </div>
- <div class="meta">
-  <div><small>Google rating</small><span class="big">4.8</span> <span class="stars">★★★★★</span></div>
-  <div><small>Reviews</small><b>911 on Google</b></div>
-  <div><small>Open</small><b>Mon-Sat 5:30 AM-11 PM</b></div>
-  <div><small>Where</small><b>Sector 9, New Panvel East</b></div>
- </div>
+ <div class="hero-grid"></div>
+ <div class="hero-txt"><div class="wrap">
+  <h1 class="disp"><span class="w"><span style="--i:0">Build a</span></span><span class="w"><span class="gold" style="--i:1">stronger</span></span><span class="w"><span style="--i:2">you.</span></span></h1>
+  <p class="hero-sub">Gym, CrossFit, cardio, zumba and aerobics in New Panvel East.</p>
+  <div class="hero-cta"><a class="btn pri" href="#reviews">See reviews</a><a class="btn sec" href="tel:+919833769885">Call now</a></div>
+ </div></div>
+ <img class="hero-img" id="heroimg" src="h_17924314.jpg" alt="Athlete portrait (placeholder photo)">
+ <div class="badge"><span class="stars">★★★★★</span><br><b>4.8</b> <small>Google rating · 911 reviews</small></div>
+ <div class="scrollhint">Scroll down</div>
+ <div class="hero-fade"></div>
 </section>
-<div class="ticker"><div><span>Gym</span><span>/</span><span>CrossFit</span><span>/</span><span>Cardio</span><span>/</span><span>Zumba</span><span>/</span><span>Aerobics</span><span>/</span><span>Kickboxing</span><span>/</span><span>Yoga</span><span>/</span><span>Gym</span><span>/</span><span>CrossFit</span><span>/</span><span>Cardio</span><span>/</span><span>Zumba</span><span>/</span><span>Aerobics</span><span>/</span><span>Kickboxing</span><span>/</span><span>Yoga</span><span>/</span></div></div>
 
 <section id="gym" data-label="The gym"><div class="wrap">
  <div class="gym-top">
-  <div class="rv"><div class="eyebrow"><b>01</b> The gym</div><h2>Everything<br>you train <span class="gold">with.</span></h2></div>
-  <div class="rv" style="--d:150"><p>Machines, free weights and a CrossFit area, all on one floor in Sector 9.</p></div>
+  <div class="rv"><div class="eyebrow">Inside the gym</div><h2>Everything you<br>train <span class="gold">with.</span></h2></div>
+  <div class="rv" style="--d:150"><p>Machines, free weights and a CrossFit area, all on one floor in Sector 9.</p>
+   <div class="chips"><span>Gym</span><span>CrossFit</span><span>Cardio</span><span>Aerobics</span><span>Zumba</span><span>Kickboxing</span><span>Yoga</span></div></div>
  </div>
  <div class="cards">
-  <div class="gcard rv" style="--d:0"><div class="ph"><img loading="lazy" src="free.jpg" alt="Dumbbell racks"></div><div class="cap"><span>01</span><button data-img="free.jpg">View <i>→</i></button></div><h3>Free weights</h3></div>
-  <div class="gcard rv" style="--d:140"><div class="ph"><img loading="lazy" src="func.jpg" alt="Battle ropes and weights on turf"></div><div class="cap"><span>02</span><button data-img="func.jpg">View <i>→</i></button></div><h3>Functional zone</h3></div>
-  <div class="gcard rv" style="--d:280"><div class="ph"><img loading="lazy" src="mach.jpg" alt="Strength machines"></div><div class="cap"><span>03</span><button data-img="mach.jpg">View <i>→</i></button></div><h3>Strength machines</h3></div>
-  <div class="gcard rv" style="--d:420"><div class="ph"><img loading="lazy" src="smith.jpg" alt="Smith machine"></div><div class="cap"><span>04</span><button data-img="smith.jpg">View <i>→</i></button></div><h3>Smith machine and racks</h3></div>
+  <div class="gcard rv" style="--d:0"><div class="ph"><img loading="lazy" src="free.jpg" alt="Dumbbell racks"></div><h3>Free weights</h3><button data-img="free.jpg">Find out more <i>→</i></button></div>
+  <div class="gcard rv" style="--d:140"><div class="ph"><img loading="lazy" src="func.jpg" alt="Battle ropes and weights on turf"></div><h3>Functional zone</h3><button data-img="func.jpg">Find out more <i>→</i></button></div>
+  <div class="gcard rv" style="--d:280"><div class="ph"><img loading="lazy" src="mach.jpg" alt="Strength machines"></div><h3>Strength machines</h3><button data-img="mach.jpg">Find out more <i>→</i></button></div>
+  <div class="gcard rv" style="--d:420"><div class="ph"><img loading="lazy" src="smith.jpg" alt="Smith machine"></div><h3>Smith machine and racks</h3><button data-img="smith.jpg">Find out more <i>→</i></button></div>
  </div>
 </div></section>
 
 <section id="plan" data-label="Plan"><div class="wrap plan">
- <div class="rv"><div class="eyebrow"><b>02</b> Membership</div><h2>One plan.<br><span class="gold">Everything in.</span></h2><p class="l">No long menu to read. One combo plan that covers the floor and the classes.</p></div>
+ <div class="rv"><div class="eyebrow">Membership</div><h2>One plan.<br><span class="gold">Everything in.</span></h2><p class="l">No long menu to read. One combo plan that covers the floor and the classes.</p></div>
  <div class="pcard rv" style="--d:200" id="pcard">
   <span class="tag">Combo plan</span>
   <div class="price">From ₹2,000 <small>/ month</small></div>
@@ -248,8 +224,8 @@ footer a{color:var(--gold)}
 </div></section>
 
 <section id="reviews" data-label="Reviews"><div class="wrap">
- <div class="rev-head rv"><div><div class="eyebrow"><b>03</b> Google reviews</div><h2>What members<br><span class="gold">say.</span></h2></div>
-  <a class="btn sec" href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">All reviews <i>→</i></a></div>
+ <div class="rev-head rv"><div><div class="eyebrow">Google reviews</div><h2>What members<br><span class="gold">say.</span></h2></div>
+  <a class="btn sec" href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">All reviews on Google →</a></div>
  <div class="bento" id="bento">
 <div class="tile stat gl"><span class="stars">★★★★★</span><div><div class="n gold">4.8</div><span class="s">Google rating</span></div></div>
 <div class="tile big"><div><div class="stars" style="margin-bottom:14px">★★★★★</div><p class="q sm">I&#x27;ve had a really good experience at this gym! The gym is well-maintained and has almost all the equipment you need for a good workout.
@@ -260,8 +236,8 @@ Overall, a great place to work out with a supportive trainers and a positive env
 <div class="tile ph tall"><img loading="lazy" src="func.jpg" alt=""></div>
 <div class="tile stat"><div class="n">911</div><span class="s">Google reviews</span></div>
 <div class="tile stat"><div class="n">834</div><span class="s">five-star reviews out of 911</span><div class="bar"><i></i></div></div>
-<div class="tile ph wide hm"><img loading="lazy" src="floor.jpg" alt=""></div>
-<div class="tile ph hm"><img loading="lazy" src="cardio.jpg" alt=""></div>
+<div class="tile ph wide"><img loading="lazy" src="floor.jpg" alt=""></div>
+<div class="tile ph "><img loading="lazy" src="cardio.jpg" alt=""></div>
 <div class="tile wide"><div><div class="stars" style="margin-bottom:14px">★★★★★</div><p class="q sm">Really a great and friendly gym! The atmosphere is positive, comfortable, and welcoming. A special mention to our trainer, Mr. Arjun Sir, who is one of the best trainers I’ve come across. He is supportive, motivating, and always guides us with the right techniques and workouts.
 
 Highly recommended for anyone looking for a friendly environment, good training, and genuine support on their fitness journey! 💪✨.
@@ -269,7 +245,7 @@ A new routine added to my daily basis🤩</p></div><div class="who"><div><b>Kanc
 <div class="tile wide"><div><div class="stars" style="margin-bottom:14px">★★★★★</div><p class="q">Just started at Shree Samarth Gym and having a great experience! The gym is quite good, well-maintained with good equipment. Special mention to the trainer Anirban sir - he is helpful, knowledgeable and always ready to guide you with proper form.</p></div><div class="who"><div><b>Sreya Saini</b><em>4 weeks ago on Google</em></div><a href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">Read on Google →</a></div></div>
 <div class="tile wide"><div><div class="stars" style="margin-bottom:14px">★★★★★</div><p class="q">A new routine  started with a goal to acheive a fit and strong body. For that we  have got a super trainer Arjun sir. I am really greatful to join this gym and getting a dedicated trainer like arjun sir for inspiring me to achieve my goal and become a stronger women.</p></div><div class="who"><div><b>arya pillai</b><em>2 months ago on Google</em></div><a href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">Read on Google →</a></div></div>
 <div class="tile wide"><div><div class="stars" style="margin-bottom:14px">★★★★★</div><p class="q">Really happy with this gym! The atmosphere is very friendly and comfortable, and everyone is supportive. A special mention to our trainer, Arjun Sir — he is really good, patient, and always motivates and guides us properly. He makes workouts more enjoyable and keeps us motivated to stay consistent. Overall, a great place to work out! 💪😊</p></div><div class="who"><div><b>Gaurigarima Nair</b><em>2 months ago on Google</em></div><a href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">Read on Google →</a></div></div>
-<div class="tile ph hm"><img loading="lazy" src="smith.jpg" alt=""></div>
+<div class="tile ph "><img loading="lazy" src="smith.jpg" alt=""></div>
 <div class="tile wide"><div><div class="stars" style="margin-bottom:14px">★★★★★</div><p class="q">I would recommend if you want to Join Gym you must Visit Shree Samarth Gym. Its is recommended that Trainer Yash More is very good at training. Whatever you want muscle gain or loss he will train you accordingly and will take care of your Diet Plan and keep taking follow up from you.
 
 Once you visit this Gym I would highly recommend you that you must take training from Yash More (Trainer)</p></div><div class="who"><div><b>Ujwal Bagde</b><em>4 weeks ago on Google</em></div><a href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">Read on Google →</a></div></div>
@@ -279,7 +255,7 @@ Once you visit this Gym I would highly recommend you that you must take training
 
 <section id="visit" data-label="Visit"><div class="wrap visit">
  <div>
-  <div class="eyebrow rv"><b>04</b> Find us</div><h2 class="rv" style="--d:100">Come<br><span class="gold">train.</span></h2>
+  <div class="eyebrow rv">Find us</div><h2 class="rv" style="--d:100">Come<br><span class="gold">train.</span></h2>
   <div class="info rv" style="--d:200">
    <div><small>Address</small><p>Shree Sidhivinayak Enclave, Shop No. 6, 7, 8, near D.A.V. Public School, Sector 9, New Panvel East, Panvel, Maharashtra 410206</p></div>
    <div><small>Hours</small><p>Mon to Sat: 5:30 AM to 11 PM<br>Sunday: 5:30 AM to 9 PM<br><span style="color:var(--mut);font-size:13px">Call to confirm before you visit.</span></p></div>
@@ -312,8 +288,9 @@ lb.onclick=()=>lb.classList.remove('on');
 function tilt(el,max){el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform=`rotateY(${x*max}deg) rotateX(${-y*max}deg) translateZ(10px)`});el.addEventListener('pointerleave',()=>el.style.transform='')}
 document.querySelectorAll('.gcard .ph').forEach(e=>tilt(e,14));tilt(document.getElementById('pcard'),6);
 // hero parallax
-const hi=document.getElementById('heroimg');{const p=new URLSearchParams(location.search).get('h');if(p){hi.src='h_'+p+'.jpg';hi.classList.remove('ha');hi.classList.add({17924314:'ha',38159850:'hb',17607244:'hc'}[p])}}
-addEventListener('pointermove',e=>{if(innerWidth<860)return;const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;hi.style.transform=`translate(${x*-16}px,${y*-8}px)`});
+const hi=document.getElementById('heroimg');
+addEventListener('pointermove',e=>{if(innerWidth<860)return;const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;hi.style.transform=`translate(${x*-22}px,${y*-12}px) rotateY(${x*4}deg)`});
+addEventListener('scroll',()=>{const s=Math.min(scrollY,700);document.querySelector('.hero-txt').style.transform=`translateY(calc(-52% + ${s*.25}px))`},{passive:true});
 // rail
 const secs=[...document.querySelectorAll('section[data-label]')],rail=document.getElementById('rail'),ball=document.getElementById('ball'),fill=document.getElementById('fill');
 const dots=secs.map((s,i)=>{const a=document.createElement('a');a.href='#'+s.id;a.innerHTML='<span>'+s.dataset.label+'</span>';a.style.top=(i/(secs.length-1)*100)+'%';rail.appendChild(a);return a});
@@ -331,19 +308,19 @@ document.querySelectorAll('.tile').forEach((t,i)=>{const d=dirs[i%dirs.length];t
  const svg=document.getElementById('map');
  const order=H.map((h,i)=>i).sort((a,b)=>(H[a][0]+H[a][1])-(H[b][0]+H[b][1]));
  let minx=1e9,maxx=-1e9,miny=1e9,maxy=-1e9,out='',gp;
- const defs='';
+ const defs='<defs><linearGradient id="gt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a3d24"/><stop offset="1" stop-color="#2b2315"/></linearGradient><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd77a"/><stop offset="1" stop-color="#d9981a"/></linearGradient><filter id="gl"><feGaussianBlur stdDeviation="6"/></filter></defs>';
  order.forEach(i=>{const [x,y,hz]=H[i];const isg=i===HEX.gym;const hgt=isg?3.2:hz;const r=R*.93;
   const top=[],bot=[];for(let a=0;a<6;a++){const an=Math.PI/180*(60*a+30);const vx=x+r*Math.cos(an),vy=y+r*Math.sin(an);top.push(P(vx,vy,hgt));bot.push(P(vx,vy,0))}
   top.concat(bot).forEach(p=>{minx=Math.min(minx,p[0]);maxx=Math.max(maxx,p[0]);miny=Math.min(miny,p[1]);maxy=Math.max(maxy,p[1])});
   const tp=top.map(p=>p.map(n=>n.toFixed(1)).join(',')).join(' ');
-  if(hz===0){out+=`<polygon points="${tp}" fill="#0f1a20" stroke="rgba(110,170,200,.22)" stroke-width="1"/>`;return}
-  let sides='';for(let a=0;a<6;a++){const b=(a+1)%6;const ang=Math.PI/180*(60*a+60);const nx=Math.cos(ang),ny=Math.sin(ang);if((nx+ny)>0.1){sides+=`<polygon points="${top[a]} ${top[b]} ${bot[b]} ${bot[a]}" fill="${isg?'#a87a12':'#16130c'}" stroke="rgba(242,182,50,.25)" stroke-width=".6"/>`}}
-  out+=`<g class="hx">${sides}<polygon points="${tp}" fill="${isg?'#f2b632':'#2a2418'}" stroke="rgba(242,182,50,${isg?1:.5})" stroke-width="${isg?2:1}"/></g>`;
+  if(hz===0){out+=`<polygon points="${tp}" fill="#12232c" stroke="rgba(110,170,200,.28)" stroke-width="1"/>`;return}
+  let sides='';for(let a=0;a<6;a++){const b=(a+1)%6;const ang=Math.PI/180*(60*a+60);const nx=Math.cos(ang),ny=Math.sin(ang);if((nx+ny)>0.1){sides+=`<polygon points="${top[a]} ${top[b]} ${bot[b]} ${bot[a]}" fill="${isg?'#9a6a0c':'#14100a'}" stroke="rgba(242,182,50,.25)" stroke-width=".6"/>`}}
+  out+=`<g class="hx">${sides}<polygon points="${tp}" fill="${isg?'url(#gg)':'url(#gt)'}" stroke="rgba(242,182,50,${isg?1:.5})" stroke-width="${isg?2:1}"/></g>`;
   if(isg)gp=P(x,y,hgt)});
  const pad=10;const vb=[minx-pad,miny-pad-60,maxx-minx+pad*2,maxy-miny+pad*2+60];
  svg.setAttribute('viewBox',vb.join(' '));
- const lab=(t,x,y)=>{const p=P(x,y,2);return `<text x="${p[0]}" y="${p[1]}" fill="rgba(255,255,255,.55)" font-family="JetBrains Mono" font-size="12" font-weight="500" letter-spacing="3" text-anchor="middle">${t}</text>`};
- svg.innerHTML=defs+out+lab('MUMBAI',-27,-3)+lab('NAVI MUMBAI',-8,-8)+lab('PANVEL',6,6);
+ const lab=(t,x,y)=>{const p=P(x,y,2);return `<text x="${p[0]}" y="${p[1]}" fill="rgba(255,255,255,.55)" font-family="Inter" font-size="13" font-weight="600" letter-spacing="3" text-anchor="middle">${t}</text>`};
+ svg.innerHTML=defs+`<ellipse cx="${gp[0]}" cy="${gp[1]+40}" rx="160" ry="80" fill="rgba(242,182,50,.18)" filter="url(#gl)"/>`+out+lab('MUMBAI',-27,-3)+lab('NAVI MUMBAI',-8,-8)+lab('PANVEL',6,6);
  const pin=document.getElementById('pin');
  function place(){const bx=document.getElementById('mapbox').getBoundingClientRect();const s=Math.min(bx.width/vb[2],bx.height/vb[3]);const ox=(bx.width-vb[2]*s)/2,oy=(bx.height-vb[3]*s)/2;pin.style.left=(ox+(gp[0]-vb[0])*s)+'px';pin.style.top=(oy+(gp[1]-vb[1])*s+2)+'px'}
  place();addEventListener('resize',place);
