@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shree Samarth Gym | New Panvel East</title>
+<meta name="description" content="Shree Samarth Gym, Sector 9, New Panvel East. Gym, CrossFit, cardio, zumba and aerobics. 4.8 on Google, 911 reviews.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#080706;--card:#12100d;--line:rgba(255,255,255,.08);--gold:#f2b632;--gold2:#ffd77a;--tx:#f4efe6;--mut:#a79f92;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{font-family:Inter,system-ui,sans-serif;color:var(--tx);background:var(--bg);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.disp{font-family:'Plus Jakarta Sans',Inter,sans-serif;font-weight:800;letter-spacing:-.03em;line-height:1.02}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+section{position:relative;padding:120px 0}
+.gold{background:linear-gradient(100deg,var(--gold2),var(--gold) 55%,#c98a10);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:600;display:flex;gap:10px;align-items:center}
+.eyebrow:before{content:"";width:28px;height:2px;background:var(--gold);box-shadow:0 0 12px var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 28px;border-radius:99px;font-weight:600;font-size:15px;transition:transform .4s var(--ease),box-shadow .4s var(--ease),background .3s;will-change:transform}
+.btn.pri{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#150f02;box-shadow:0 10px 30px -8px rgba(242,182,50,.6)}
+.btn.pri:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 18px 40px -8px rgba(242,182,50,.8)}
+.btn.sec{border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.04);backdrop-filter:blur(8px)}
+.btn.sec:hover{transform:translateY(-3px);border-color:var(--gold);background:rgba(242,182,50,.08)}
+/* reveal */
+.rv{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease);transition-delay:calc(var(--d,0)*1ms)}
+.rv.in{opacity:1;transform:none}
+/* nav */
+nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:50;display:flex;gap:6px;align-items:center;padding:8px 10px 8px 22px;border-radius:99px;background:rgba(20,17,12,.6);backdrop-filter:blur(16px);border:1px solid var(--line);animation:navin 1.2s var(--ease) .3s both}
+@keyframes navin{from{opacity:0;transform:translate(-50%,-30px)}}
+nav .logo{font-family:'Plus Jakarta Sans';font-weight:800;margin-right:14px;font-size:15px;white-space:nowrap}
+nav .logo b{color:var(--gold)}
+nav a.l{padding:9px 14px;border-radius:99px;font-size:14px;color:var(--mut);transition:.3s}
+nav a.l:hover{color:var(--tx);background:rgba(255,255,255,.06)}
+nav .call{white-space:nowrap;background:var(--gold);color:#150f02;padding:10px 18px;border-radius:99px;font-weight:600;font-size:14px;margin-left:6px;transition:.3s}
+nav .call:hover{transform:scale(1.05)}
+/* hero */
+#home{min-height:100vh;padding:0;display:flex;align-items:center;overflow:hidden;background:radial-gradient(60% 55% at 68% 45%,rgba(242,182,50,.16),transparent 70%),var(--bg)}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(70% 70% at 60% 45%,#000,transparent);-webkit-mask-image:radial-gradient(70% 70% at 60% 45%,#000,transparent)}
+.hero-txt{position:absolute;z-index:1;left:0;right:0;top:50%;transform:translateY(-52%)}
+.hero-txt h1{font-size:clamp(54px,9.4vw,150px);max-width:900px}
+.hero-txt h1 .w{display:block;overflow:hidden;padding-bottom:.16em;margin-bottom:-.1em}
+.hero-txt h1 .w>span{display:inline-block;padding-bottom:.1em;transform:translateY(110%);animation:rise 1.3s var(--ease) both;animation-delay:calc(var(--i)*140ms + 600ms)}
+@keyframes rise{to{transform:none}}
+.hero-img{position:absolute;right:max(2vw,0px);bottom:0;height:96vh;max-height:1000px;z-index:2;mix-blend-mode:screen;pointer-events:none;transform-origin:50% 100%;animation:imgin 2s var(--ease) .2s both;filter:contrast(1.45) brightness(.8);mask-image:radial-gradient(ellipse 62% 58% at 50% 48%,#000 45%,transparent 100%);-webkit-mask-image:radial-gradient(ellipse 62% 58% at 50% 48%,#000 45%,transparent 100%);will-change:transform}
+@keyframes imgin{from{opacity:0;transform:translateY(40px) scale(.96)}}
+.hero-sub{position:relative;z-index:3;max-width:430px;margin-top:34px;color:#cfc7b8;font-size:17px;line-height:1.55;opacity:0;animation:fadeup 1.1s var(--ease) 1.4s both}
+.hero-cta{position:relative;z-index:3;display:flex;gap:14px;margin-top:30px;flex-wrap:wrap;opacity:0;animation:fadeup 1.1s var(--ease) 1.6s both}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.badge{position:absolute;z-index:4;right:9vw;bottom:14vh;padding:16px 22px;border-radius:20px;background:rgba(18,15,10,.7);backdrop-filter:blur(14px);border:1px solid rgba(242,182,50,.35);box-shadow:0 20px 50px -15px rgba(242,182,50,.35);animation:fadeup 1s var(--ease) 2s both,float 5s ease-in-out 3s infinite}
+.badge b{font-family:'Plus Jakarta Sans';font-size:34px;font-weight:800}
+.badge small{display:block;color:var(--mut);font-size:13px;margin-top:2px}
+.stars{color:var(--gold);letter-spacing:3px;font-size:14px}
+@keyframes float{50%{transform:translateY(-10px)}}
+.scrollhint{position:absolute;left:28px;bottom:26px;z-index:4;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--mut);writing-mode:vertical-rl;animation:fadeup 1s 2.2s both}
+.hero-fade{position:absolute;left:0;right:0;bottom:0;height:22vh;background:linear-gradient(transparent,var(--bg));z-index:3;pointer-events:none}
+/* gym */
+.gym-top{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:70px}
+.gym-top h2{font-size:clamp(40px,5.6vw,78px);margin-top:18px}
+.gym-top p{color:var(--mut);font-size:17px;line-height:1.6;max-width:440px;border-left:3px solid var(--gold);padding-left:20px;box-shadow:-8px 0 20px -12px var(--gold)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chips span{padding:8px 16px;border:1px solid var(--line);border-radius:99px;font-size:13px;color:#d9d1c2;background:rgba(255,255,255,.03);transition:.3s}
+.chips span:hover{border-color:var(--gold);color:var(--gold)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;perspective:1400px;padding-bottom:50px}
+.gcard{--ty:0px;--r:0deg;position:relative;transform:translateY(var(--ty)) rotate(var(--r));transition:transform .8s var(--ease)}
+.gcard:nth-child(1){--ty:0px;--r:-2.5deg}.gcard:nth-child(2){--ty:46px;--r:2deg}.gcard:nth-child(3){--ty:8px;--r:-1.5deg}.gcard:nth-child(4){--ty:54px;--r:2.5deg}
+.gcard .ph{aspect-ratio:3/4.3;border-radius:28px;overflow:hidden;position:relative;border:1px solid var(--line);box-shadow:0 30px 60px -25px #000;transition:transform .5s var(--ease),box-shadow .5s;transform-style:preserve-3d;will-change:transform}
+.gcard .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.gcard:hover .ph img{transform:scale(1.08)}
+.gcard .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(8,7,6,.7))}
+.gcard h3{font-size:20px;margin:20px 4px 6px;letter-spacing:-.02em}
+.gcard button{background:none;border:0;color:var(--gold);font:600 14px Inter;cursor:pointer;padding:4px;display:inline-flex;gap:8px;align-items:center}
+.gcard button i{display:inline-block;transition:transform .4s var(--ease);font-style:normal}
+.gcard button:hover i{transform:translateX(6px)}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.88);backdrop-filter:blur(10px);display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .4s}
+.lb.on{opacity:1;pointer-events:auto}
+.lb img{max-width:min(92vw,900px);max-height:88vh;border-radius:20px;transform:scale(.9);transition:transform .6s var(--ease)}
+.lb.on img{transform:none}
+/* plan */
+.plan{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.plan h2{font-size:clamp(40px,5.6vw,78px);margin:18px 0 20px}
+.plan p.l{color:var(--mut);font-size:17px;line-height:1.6;max-width:420px}
+.pcard{position:relative;padding:44px;border-radius:32px;background:linear-gradient(160deg,#1a1610,#0d0b08);border:1px solid rgba(242,182,50,.3);box-shadow:0 40px 80px -30px rgba(242,182,50,.25),inset 0 1px 0 rgba(255,255,255,.08);transform-style:preserve-3d;transition:transform .5s var(--ease)}
+.pcard:before{content:"";position:absolute;inset:-1px;border-radius:32px;padding:1px;background:conic-gradient(from var(--a,0deg),transparent 60%,var(--gold),transparent);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:spin 6s linear infinite}
+@property --a{syntax:'<angle>';inherits:false;initial-value:0deg}
+@keyframes spin{to{--a:360deg}}
+.pcard .tag{display:inline-block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(242,182,50,.4);padding:6px 12px;border-radius:99px}
+.pcard .price{white-space:nowrap;font-family:'Plus Jakarta Sans';font-weight:800;font-size:clamp(40px,4.6vw,60px);letter-spacing:-.04em;margin:22px 0 4px}
+.pcard .price small{font-size:16px;color:var(--mut);font-weight:600;letter-spacing:0}
+.pcard .note{font-size:12.5px;color:var(--mut)}
+.pcard ul{list-style:none;margin:28px 0 32px;display:grid;gap:14px}
+.pcard li{display:flex;gap:12px;align-items:center;color:#e6dfd0}
+.pcard li:before{content:"";width:20px;height:20px;border-radius:50%;background:var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-6.5' fill='none' stroke='%23150f02' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");flex:none;box-shadow:0 0 14px rgba(242,182,50,.5)}
+.pcard .btn{width:100%;justify-content:center}
+/* reviews */
+.rev-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:50px;flex-wrap:wrap}
+.rev-head h2{font-size:clamp(40px,5.6vw,78px);margin-top:18px}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(210px,auto);grid-auto-flow:dense;gap:18px;perspective:1600px}
+.tile{position:relative;border-radius:28px;background:var(--card);border:1px solid var(--line);padding:30px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;
+ opacity:0;transform:translate(var(--fx,0),var(--fy,60px)) rotate(var(--fr,0deg)) scale(.85);transition:opacity .9s var(--ease),transform 1.3s var(--ease),border-color .4s,box-shadow .4s;transition-delay:calc(var(--d,0)*1ms)}
+.tile.in{opacity:1;transform:none}
+.tile:hover{border-color:rgba(242,182,50,.45);box-shadow:0 30px 60px -30px rgba(242,182,50,.35);transition-delay:0s}
+.tile.big{grid-column:span 2;grid-row:span 2}.tile.wide{grid-column:span 2}.tile.tall{grid-row:span 2}
+.tile.stat .n{font-family:'Plus Jakarta Sans';font-weight:800;font-size:clamp(56px,6.4vw,96px);letter-spacing:-.05em;line-height:.95}
+.tile.stat span.s{color:var(--mut);font-size:15px;margin-top:8px;display:block}
+.tile.gl{background:radial-gradient(90% 90% at 0 0,rgba(242,182,50,.28),var(--card) 70%)}
+.bar{height:8px;border-radius:9px;background:rgba(255,255,255,.08);overflow:hidden;margin-top:16px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));border-radius:9px;transition:width 2s var(--ease) .6s;box-shadow:0 0 14px var(--gold)}
+.tile.in .bar i{width:91.5%}
+.q{white-space:pre-line;font-size:15.5px;line-height:1.6;color:#e6dfd0}
+.q.sm{font-size:14.5px}
+.who{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:20px;font-size:13.5px}
+.who b{display:block;font-weight:600;color:var(--tx)}.who em{font-style:normal;color:var(--mut);font-size:12.5px}
+.who a{color:var(--gold);font-weight:600;white-space:nowrap;display:inline-flex;gap:6px;transition:.3s}
+.who a:hover{gap:11px}
+.tile.ph{padding:0}.tile.ph img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;transition:transform 1.4s var(--ease)}
+.tile.ph:hover img{transform:scale(1.07)}
+.tile.ph:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 60%,rgba(8,7,6,.6))}
+/* visit */
+.visit{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:center}
+.visit h2{font-size:clamp(40px,5vw,70px);margin:18px 0 30px}
+.info{display:grid;gap:22px;margin-bottom:34px}
+.info div{border-left:2px solid rgba(242,182,50,.5);padding-left:18px}
+.info small{display:block;color:var(--gold);font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;margin-bottom:5px}
+.info p{color:#d9d1c2;line-height:1.5;font-size:15.5px}
+.mapbox{position:relative;aspect-ratio:1.25;border-radius:32px;border:1px solid var(--line);background:radial-gradient(70% 70% at 55% 55%,#16120b,#0a0907);overflow:hidden;box-shadow:inset 0 0 80px rgba(0,0,0,.6)}
+#map{position:absolute;inset:0;width:100%;height:100%}
+#map .hx{transition:transform .5s var(--ease)}
+.pin{position:absolute;transform:translate(-50%,-100%);z-index:5;display:flex;flex-direction:column;align-items:center;animation:drop 1.4s cubic-bezier(.3,1.5,.5,1) .3s both}
+@keyframes drop{from{opacity:0;transform:translate(-50%,-340%)}}
+.flag{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#150f02;font:800 13px 'Plus Jakarta Sans';padding:10px 16px;border-radius:12px 12px 12px 3px;white-space:nowrap;box-shadow:0 14px 30px -8px rgba(242,182,50,.7);display:flex;gap:8px;align-items:center;transition:transform .4s var(--ease);animation:sway 3.5s ease-in-out infinite;transform-origin:0 100%}
+.flag:hover{transform:scale(1.08) rotate(-2deg)}
+@keyframes sway{50%{transform:rotate(-2.5deg)}}
+.stem{width:3px;height:42px;background:linear-gradient(var(--gold),#7a5408);border-radius:2px}
+.foot{width:22px;height:9px;border-radius:50%;background:rgba(242,182,50,.55);filter:blur(2px);box-shadow:0 0 18px var(--gold);animation:pulse 2s infinite}
+@keyframes pulse{50%{transform:scale(1.6);opacity:.4}}
+.credit{position:absolute;right:14px;bottom:10px;font-size:10.5px;color:#7d7566;z-index:6}
+footer{padding:50px 0 110px;border-top:1px solid var(--line);color:var(--mut);font-size:13.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;line-height:1.6}
+footer a{color:var(--gold)}
+/* rail */
+.rail{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:60;height:300px;width:2px}
+.rail .line{position:absolute;left:0;top:0;bottom:0;width:2px;background:rgba(255,255,255,.12);border-radius:2px}
+.rail .fill{position:absolute;left:0;top:0;width:2px;height:0;background:linear-gradient(var(--gold2),var(--gold));box-shadow:0 0 12px var(--gold);border-radius:2px}
+.rail a{position:absolute;left:1px;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;border:2px solid rgba(255,255,255,.35);background:var(--bg);transition:border-color .4s,transform .4s}
+.rail a span{position:absolute;right:22px;top:50%;transform:translateY(-50%) translateX(8px);font-size:12px;color:var(--mut);opacity:0;white-space:nowrap;transition:.4s var(--ease);pointer-events:none}
+.rail a:hover span,.rail a.on span{opacity:1;transform:translateY(-50%)}
+.rail a.on{border-color:var(--gold);transition-delay:.5s}
+.rail a.on span{color:var(--gold)}
+.ball{position:absolute;left:1px;top:0;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff3c9,var(--gold) 55%,#b87a08);box-shadow:0 0 18px 4px rgba(242,182,50,.75);transition:top .9s cubic-bezier(.5,0,.9,.35);z-index:2}
+.ball.land{animation:land .6s var(--ease)}
+@keyframes land{0%{transform:scale(1.5,.6)}40%{transform:scale(.8,1.3)}100%{transform:none}}
+.mbar{display:none}
+@media(max-width:860px){
+ section{padding:80px 0}.wrap{padding:0 20px}
+ nav{top:10px;padding:6px 8px 6px 16px}nav a.l{display:none}nav .logo{margin:0 10px 0 0}
+ .hero-txt{top:46%}.hero-txt h1{font-size:clamp(46px,14vw,80px)}
+ .hero-img{height:62vh;right:-14vw;opacity:.9}
+ .hero-sub{font-size:15px;max-width:280px}
+ .badge{right:14px;bottom:auto;top:96px;padding:10px 14px}.badge b{font-size:22px}
+ .scrollhint{display:none}
+ .gym-top,.plan,.visit{grid-template-columns:1fr;gap:30px}
+ .cards{grid-template-columns:1fr 1fr;gap:14px}.gcard:nth-child(n){--ty:0px}.gcard:nth-child(even){--ty:26px}
+ .gcard h3{font-size:16px}
+ .bento{grid-template-columns:1fr 1fr;gap:12px;grid-auto-rows:minmax(150px,auto)}
+ .tile{padding:20px;border-radius:22px}.tile.big{grid-column:span 2;grid-row:span 1}.tile.wide{grid-column:span 2}.tile.tall{grid-row:span 1}
+ .rail{right:8px;height:200px}.rail a span{display:none}
+ .pcard{padding:30px}.pcard .price{font-size:50px}
+ .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:70;gap:10px;animation:fadeup 1s 2.4s both}
+ .mbar a{flex:1;text-align:center;padding:15px;border-radius:99px;font-weight:600;font-size:15px;backdrop-filter:blur(12px)}
+ .mbar .c{background:var(--gold);color:#150f02}.mbar .w{background:rgba(20,17,12,.85);border:1px solid rgba(242,182,50,.5);color:var(--gold)}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.tile{opacity:1;transform:none}.hero-txt h1 .w>span,.hero-sub,.hero-cta,.badge{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav>
+ <a class="logo" href="#home">Shree <b>Samarth</b> Gym</a>
+ <a class="l" href="#gym">The gym</a><a class="l" href="#plan">Plan</a><a class="l" href="#reviews">Reviews</a><a class="l" href="#visit">Visit</a>
+ <a class="call" href="tel:+919833769885">Call now</a>
+</nav>
+<div class="rail" id="rail"><div class="line"></div><div class="fill" id="fill"></div><div class="ball" id="ball"></div></div>
+
+<section id="home" data-label="Home">
+ <div class="hero-grid"></div>
+ <div class="hero-txt"><div class="wrap">
+  <h1 class="disp"><span class="w"><span style="--i:0">Build a</span></span><span class="w"><span class="gold" style="--i:1">stronger</span></span><span class="w"><span style="--i:2">you.</span></span></h1>
+  <p class="hero-sub">Gym, CrossFit, cardio, zumba and aerobics in New Panvel East.</p>
+  <div class="hero-cta"><a class="btn pri" href="#reviews">See reviews</a><a class="btn sec" href="tel:+919833769885">Call now</a></div>
+ </div></div>
+ <img class="hero-img" id="heroimg" src="hero.jpg" alt="Athlete portrait (placeholder photo)">
+ <div class="badge"><span class="stars">★★★★★</span><br><b>4.8</b> <small>Google rating · 911 reviews</small></div>
+ <div class="scrollhint">Scroll down</div>
+ <div class="hero-fade"></div>
+</section>
+
+<section id="gym" data-label="The gym"><div class="wrap">
+ <div class="gym-top">
+  <div class="rv"><div class="eyebrow">Inside the gym</div><h2>Everything you<br>train <span class="gold">with.</span></h2></div>
+  <div class="rv" style="--d:150"><p>Machines, free weights and a CrossFit area, all on one floor in Sector 9.</p>
+   <div class="chips"><span>Gym</span><span>CrossFit</span><span>Cardio</span><span>Aerobics</span><span>Zumba</span><span>Kickboxing</span><span>Yoga</span></div></div>
+ </div>
+ <div class="cards">
+  <div class="gcard rv" style="--d:0"><div class="ph"><img loading="lazy" src="free.jpg" alt="Dumbbell racks"></div><h3>Free weights</h3><button data-img="free.jpg">Find out more <i>→</i></button></div>
+  <div class="gcard rv" style="--d:140"><div class="ph"><img loading="lazy" src="func.jpg" alt="Battle ropes and weights on turf"></div><h3>Functional zone</h3><button data-img="func.jpg">Find out more <i>→</i></button></div>
+  <div class="gcard rv" style="--d:280"><div class="ph"><img loading="lazy" src="mach.jpg" alt="Strength machines"></div><h3>Strength machines</h3><button data-img="mach.jpg">Find out more <i>→</i></button></div>
+  <div class="gcard rv" style="--d:420"><div class="ph"><img loading="lazy" src="smith.jpg" alt="Smith machine"></div><h3>Smith machine and racks</h3><button data-img="smith.jpg">Find out more <i>→</i></button></div>
+ </div>
+</div></section>
+
+<section id="plan" data-label="Plan"><div class="wrap plan">
+ <div class="rv"><div class="eyebrow">Membership</div><h2>One plan.<br><span class="gold">Everything in.</span></h2><p class="l">No long menu to read. One combo plan that covers the floor and the classes.</p></div>
+ <div class="pcard rv" style="--d:200" id="pcard">
+  <span class="tag">Combo plan</span>
+  <div class="price">From ₹2,000 <small>/ month</small></div>
+  <div class="note">Sample price. Call the gym for current plans.</div>
+  <ul><li>Gym floor</li><li>Cardio</li><li>CrossFit area</li><li>Zumba</li><li>Aerobics</li></ul>
+  <a class="btn pri" href="tel:+919833769885">Call to join</a>
+ </div>
+</div></section>
+
+<section id="reviews" data-label="Reviews"><div class="wrap">
+ <div class="rev-head rv"><div><div class="eyebrow">Google reviews</div><h2>What members<br><span class="gold">say.</span></h2></div>
+  <a class="btn sec" href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">All reviews on Google →</a></div>
+ <div class="bento" id="bento">
+<div class="tile stat gl"><span class="stars">★★★★★</span><div><div class="n gold">4.8</div><span class="s">Google rating</span></div></div>
+<div class="tile big"><div><div class="stars" style="margin-bottom:14px">★★★★★</div><p class="q sm">I&#x27;ve had a really good experience at this gym! The gym is well-maintained and has almost all the equipment you need for a good workout.
+
+A special mention to the trainer, Anirban sir, who is genuinely kind, supportive, and dedicated. He keeps track of our weight and diet and makes sure we follow a proper workout routine, starting with warm-ups, followed by exercises, and ending with cool-down stretches. The cool-down session especially helps with post-workout relaxation and recovery.
+
+Overall, a great place to work out with a supportive trainers and a positive environment. Definitely recommended!</p></div><div class="who"><div><b>Chinmayee Menge</b><em>3 weeks ago on Google</em></div><a href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">Read on Google →</a></div></div>
+<div class="tile ph tall"><img loading="lazy" src="func.jpg" alt=""></div>
+<div class="tile stat"><div class="n">911</div><span class="s">Google reviews</span></div>
+<div class="tile stat"><div class="n">834</div><span class="s">five-star reviews out of 911</span><div class="bar"><i></i></div></div>
+<div class="tile ph wide"><img loading="lazy" src="floor.jpg" alt=""></div>
+<div class="tile ph "><img loading="lazy" src="cardio.jpg" alt=""></div>
+<div class="tile wide"><div><div class="stars" style="margin-bottom:14px">★★★★★</div><p class="q sm">Really a great and friendly gym! The atmosphere is positive, comfortable, and welcoming. A special mention to our trainer, Mr. Arjun Sir, who is one of the best trainers I’ve come across. He is supportive, motivating, and always guides us with the right techniques and workouts.
+
+Highly recommended for anyone looking for a friendly environment, good training, and genuine support on their fitness journey! 💪✨.
+A new routine added to my daily basis🤩</p></div><div class="who"><div><b>Kanchana J Santhosh</b><em>2 months ago on Google</em></div><a href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">Read on Google →</a></div></div>
+<div class="tile wide"><div><div class="stars" style="margin-bottom:14px">★★★★★</div><p class="q">Just started at Shree Samarth Gym and having a great experience! The gym is quite good, well-maintained with good equipment. Special mention to the trainer Anirban sir - he is helpful, knowledgeable and always ready to guide you with proper form.</p></div><div class="who"><div><b>Sreya Saini</b><em>4 weeks ago on Google</em></div><a href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">Read on Google →</a></div></div>
+<div class="tile wide"><div><div class="stars" style="margin-bottom:14px">★★★★★</div><p class="q">A new routine  started with a goal to acheive a fit and strong body. For that we  have got a super trainer Arjun sir. I am really greatful to join this gym and getting a dedicated trainer like arjun sir for inspiring me to achieve my goal and become a stronger women.</p></div><div class="who"><div><b>arya pillai</b><em>2 months ago on Google</em></div><a href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">Read on Google →</a></div></div>
+<div class="tile wide"><div><div class="stars" style="margin-bottom:14px">★★★★★</div><p class="q">Really happy with this gym! The atmosphere is very friendly and comfortable, and everyone is supportive. A special mention to our trainer, Arjun Sir — he is really good, patient, and always motivates and guides us properly. He makes workouts more enjoyable and keeps us motivated to stay consistent. Overall, a great place to work out! 💪😊</p></div><div class="who"><div><b>Gaurigarima Nair</b><em>2 months ago on Google</em></div><a href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">Read on Google →</a></div></div>
+<div class="tile ph "><img loading="lazy" src="smith.jpg" alt=""></div>
+<div class="tile wide"><div><div class="stars" style="margin-bottom:14px">★★★★★</div><p class="q">I would recommend if you want to Join Gym you must Visit Shree Samarth Gym. Its is recommended that Trainer Yash More is very good at training. Whatever you want muscle gain or loss he will train you accordingly and will take care of your Diet Plan and keep taking follow up from you.
+
+Once you visit this Gym I would highly recommend you that you must take training from Yash More (Trainer)</p></div><div class="who"><div><b>Ujwal Bagde</b><em>4 weeks ago on Google</em></div><a href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">Read on Google →</a></div></div>
+<div class="tile stat gl"><div class="n gold">91%</div><span class="s">of Google reviews are five-star</span></div>
+ </div>
+</div></section>
+
+<section id="visit" data-label="Visit"><div class="wrap visit">
+ <div>
+  <div class="eyebrow rv">Find us</div><h2 class="rv" style="--d:100">Come<br><span class="gold">train.</span></h2>
+  <div class="info rv" style="--d:200">
+   <div><small>Address</small><p>Shree Sidhivinayak Enclave, Shop No. 6, 7, 8, near D.A.V. Public School, Sector 9, New Panvel East, Panvel, Maharashtra 410206</p></div>
+   <div><small>Hours</small><p>Mon to Sat: 5:30 AM to 11 PM<br>Sunday: 5:30 AM to 9 PM<br><span style="color:var(--mut);font-size:13px">Call to confirm before you visit.</span></p></div>
+   <div><small>Phone</small><p><a href="tel:+919833769885">098337 69885</a></p></div>
+  </div>
+  <div class="rv" style="--d:300;display:flex;gap:12px;flex-wrap:wrap"><a class="btn pri" href="tel:+919833769885">Call now</a><a class="btn sec" href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">Directions</a></div>
+ </div>
+ <div class="mapbox rv" style="--d:150" id="mapbox">
+  <svg id="map" preserveAspectRatio="xMidYMid meet"></svg>
+  <div class="pin" id="pin"><a class="flag" href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">Shree Samarth Gym ↗</a><div class="stem"></div><div class="foot"></div></div>
+  <div class="credit">Map data © OpenStreetMap contributors (simplified)</div>
+ </div>
+</div></section>
+
+<footer><div class="wrap"><div>Demo website prepared for Shree Samarth Gym.<br>Hero photo is a placeholder from <a href="https://www.pexels.com/license/" target="_blank" rel="noopener">Pexels</a>. Gym photos from Google Maps.</div><div>Shree Samarth Gym · Sector 9, New Panvel East<br><a href="tel:+919833769885">098337 69885</a></div></div></footer>
+
+<div class="mbar"><a class="c" href="tel:+919833769885">Call now</a><a class="w" href="https://wa.me/919833769885">WhatsApp</a></div>
+<div class="lb" id="lb"><img id="lbimg" alt=""></div>
+
+<script>
+const HEX={"R":1.25,"gym":222,"hex":[[-31.39,-16.88,1.42],[-29.23,-16.88,1.5],[-27.06,-16.88,1.87],[-24.9,-16.88,1.03],[-22.73,-16.88,1.3],[-20.57,-16.88,1.02],[-18.4,-16.88,1.26],[-16.24,-16.88,0],[-14.07,-16.88,0],[-11.91,-16.88,1.04],[-9.74,-16.88,1.05],[-7.58,-16.88,1.25],[-5.41,-16.88,1.5],[-3.25,-16.88,1.07],[-1.08,-16.88,1.13],[1.08,-16.88,1.38],[3.25,-16.88,1.57],[5.41,-16.88,1.35],[7.58,-16.88,1.24],[9.74,-16.88,1.59],[11.91,-16.88,1.03],[14.07,-16.88,1.52],[16.24,-16.88,1.17],[-32.48,-15.0,0],[-30.31,-15.0,1.26],[-28.15,-15.0,2.41],[-25.98,-15.0,1.98],[-23.82,-15.0,1.38],[-21.65,-15.0,1.22],[-19.49,-15.0,1.33],[-17.32,-15.0,0],[-15.16,-15.0,0],[-12.99,-15.0,1.04],[-10.83,-15.0,1.04],[-8.66,-15.0,1.12],[-6.5,-15.0,1.41],[-4.33,-15.0,1.26],[-2.17,-15.0,1.19],[0.0,-15.0,1.35],[2.17,-15.0,1.27],[4.33,-15.0,1.18],[6.5,-15.0,1.48],[8.66,-15.0,1.42],[10.83,-15.0,1.15],[12.99,-15.0,1.34],[15.16,-15.0,1.32],[-31.39,-13.12,2.62],[-29.23,-13.12,2.64],[-27.06,-13.12,1.7],[-24.9,-13.12,1.45],[-22.73,-13.12,1.09],[-20.57,-13.12,1.29],[-18.4,-13.12,0],[-16.24,-13.12,0],[-14.07,-13.12,0],[-11.91,-13.12,1.02],[-9.74,-13.12,1.4],[-7.58,-13.12,1.46],[-5.41,-13.12,1.34],[-3.25,-13.12,1.53],[-1.08,-13.12,1.19],[1.08,-13.12,1.42],[3.25,-13.12,1.36],[5.41,-13.12,1.35],[7.58,-13.12,1.27],[9.74,-13.12,1.5],[11.91,-13.12,1.57],[14.07,-13.12,1.28],[16.24,-13.12,1.4],[-32.48,-11.25,0],[-30.31,-11.25,2.09],[-28.15,-11.25,2.88],[-25.98,-11.25,1.92],[-23.82,-11.25,1.23],[-21.65,-11.25,1.4],[-19.49,-11.25,0],[-17.32,-11.25,0],[-15.16,-11.25,0],[-12.99,-11.25,1.01],[-10.83,-11.25,1.28],[-8.66,-11.25,1.1],[-6.5,-11.25,1.07],[-4.33,-11.25,1.04],[-2.17,-11.25,1.46],[0.0,-11.25,1.08],[2.17,-11.25,1.15],[4.33,-11.25,1.23],[6.5,-11.25,1.52],[8.66,-11.25,1.05],[10.83,-11.25,1.27],[12.99,-11.25,1.33],[15.16,-11.25,1.53],[-31.39,-9.38,2.79],[-29.23,-9.38,1.79],[-27.06,-9.38,2.54],[-24.9,-9.38,1.57],[-22.73,-9.38,1.09],[-20.57,-9.38,0],[-18.4,-9.38,0],[-16.24,-9.38,0],[-14.07,-9.38,0],[-11.91,-9.38,1.11],[-9.74,-9.38,1.14],[-7.58,-9.38,1.14],[-5.41,-9.38,1.29],[-3.25,-9.38,1.35],[-1.08,-9.38,1.16],[1.08,-9.38,1.0],[3.25,-9.38,1.25],[5.41,-9.38,1.22],[7.58,-9.38,1.34],[9.74,-9.38,1.57],[11.91,-9.38,1.41],[14.07,-9.38,1.31],[16.24,-9.38,1.37],[-32.48,-7.5,0],[-30.31,-7.5,1.49],[-28.15,-7.5,2.71],[-25.98,-7.5,2.72],[-23.82,-7.5,1.24],[-21.65,-7.5,0],[-19.49,-7.5,0],[-17.32,-7.5,0],[-15.16,-7.5,0],[-12.99,-7.5,0],[-10.83,-7.5,1.24],[-8.66,-7.5,1.06],[-6.5,-7.5,1.38],[-4.33,-7.5,1.04],[-2.17,-7.5,1.04],[0.0,-7.5,1.13],[2.17,-7.5,1.1],[4.33,-7.5,1.2],[6.5,-7.5,1.03],[8.66,-7.5,1.0],[10.83,-7.5,1.09],[12.99,-7.5,1.06],[15.16,-7.5,1.22],[-31.39,-5.62,2.33],[-29.23,-5.62,1.59],[-27.06,-5.62,1.67],[-24.9,-5.62,1.22],[-22.73,-5.62,0],[-20.57,-5.62,0],[-18.4,-5.62,0],[-16.24,-5.62,0],[-14.07,-5.62,0],[-11.91,-5.62,0],[-9.74,-5.62,1.07],[-7.58,-5.62,1.51],[-5.41,-5.62,1.6],[-3.25,-5.62,1.28],[-1.08,-5.62,1.29],[1.08,-5.62,1.05],[3.25,-5.62,1.06],[5.41,-5.62,1.21],[7.58,-5.62,1.16],[9.74,-5.62,1.5],[11.91,-5.62,1.1],[14.07,-5.62,1.01],[16.24,-5.62,1.57],[-32.48,-3.75,0],[-30.31,-3.75,1.54],[-28.15,-3.75,1.37],[-25.98,-3.75,2.78],[-23.82,-3.75,0],[-21.65,-3.75,0],[-19.49,-3.75,0],[-17.32,-3.75,0],[-15.16,-3.75,0],[-12.99,-3.75,0],[-10.83,-3.75,0],[-8.66,-3.75,1.52],[-6.5,-3.75,1.42],[-4.33,-3.75,1.16],[-2.17,-3.75,1.22],[0.0,-3.75,1.1],[2.17,-3.75,1.46],[4.33,-3.75,1.32],[6.5,-3.75,1.47],[8.66,-3.75,1.2],[10.83,-3.75,1.13],[12.99,-3.75,1.49],[15.16,-3.75,1.59],[-31.39,-1.88,2.72],[-29.23,-1.88,2.6],[-27.06,-1.88,1.91],[-24.9,-1.88,0],[-22.73,-1.88,0],[-20.57,-1.88,0],[-18.4,-1.88,0],[-16.24,-1.88,0],[-14.07,-1.88,0],[-11.91,-1.88,0],[-9.74,-1.88,0],[-7.58,-1.88,1.21],[-5.41,-1.88,1.02],[-3.25,-1.88,1.02],[-1.08,-1.88,1.17],[1.08,-1.88,1.16],[3.25,-1.88,1.42],[5.41,-1.88,1.57],[7.58,-1.88,1.27],[9.74,-1.88,1.56],[11.91,-1.88,1.59],[14.07,-1.88,1.57],[16.24,-1.88,1.22],[-32.48,0.0,1.47],[-30.31,0.0,1.42],[-28.15,0.0,2.72],[-25.98,0.0,0],[-23.82,0.0,0],[-21.65,0.0,0],[-19.49,0.0,0],[-17.32,0.0,0],[-15.16,0.0,0],[-12.99,0.0,0],[-10.83,0.0,0],[-8.66,0.0,0],[-6.5,0.0,0],[-4.33,0.0,1.5],[-2.17,0.0,1.29],[0.0,0.0,1.39],[2.17,0.0,1.48],[4.33,0.0,1.05],[6.5,0.0,1.4],[8.66,0.0,1.55],[10.83,0.0,1.47],[12.99,0.0,1.45],[15.16,0.0,1.29],[-31.39,1.88,2.29],[-29.23,1.88,2.4],[-27.06,1.88,0],[-24.9,1.88,0],[-22.73,1.88,0],[-20.57,1.88,0],[-18.4,1.88,0],[-16.24,1.88,0],[-14.07,1.88,0],[-11.91,1.88,0],[-9.74,1.88,0],[-7.58,1.88,1.58],[-5.41,1.88,1.24],[-3.25,1.88,1.24],[-1.08,1.88,1.57],[1.08,1.88,1.43],[3.25,1.88,1.1],[5.41,1.88,1.08],[7.58,1.88,1.09],[9.74,1.88,1.54],[11.91,1.88,1.48],[14.07,1.88,1.09],[16.24,1.88,1.5],[-32.48,3.75,2.57],[-30.31,3.75,2.03],[-28.15,3.75,0],[-25.98,3.75,0],[-23.82,3.75,0],[-21.65,3.75,0],[-19.49,3.75,0],[-17.32,3.75,0],[-15.16,3.75,0],[-12.99,3.75,0],[-10.83,3.75,1.08],[-8.66,3.75,1.01],[-6.5,3.75,1.58],[-4.33,3.75,1.39],[-2.17,3.75,1.32],[0.0,3.75,1.56],[2.17,3.75,1.26],[4.33,3.75,1.52],[6.5,3.75,1.5],[8.66,3.75,1.13],[10.83,3.75,1.15],[12.99,3.75,1.18],[15.16,3.75,1.14],[-31.39,5.62,1.74],[-29.23,5.62,1.45],[-27.06,5.62,0],[-24.9,5.62,0],[-22.73,5.62,0],[-20.57,5.62,0],[-18.4,5.62,0],[-16.24,5.62,0],[-14.07,5.62,1.55],[-11.91,5.62,1.21],[-9.74,5.62,1.27],[-7.58,5.62,1.35],[-5.41,5.62,1.54],[-3.25,5.62,1.25],[-1.08,5.62,1.55],[1.08,5.62,1.3],[3.25,5.62,1.32],[5.41,5.62,1.31],[7.58,5.62,1.01],[9.74,5.62,1.26],[11.91,5.62,1.11],[14.07,5.62,1.0],[16.24,5.62,1.48],[-32.48,7.5,1.81],[-30.31,7.5,2.27],[-28.15,7.5,0],[-25.98,7.5,0],[-23.82,7.5,0],[-21.65,7.5,0],[-19.49,7.5,0],[-17.32,7.5,0],[-15.16,7.5,1.2],[-12.99,7.5,1.31],[-10.83,7.5,1.33],[-8.66,7.5,1.47],[-6.5,7.5,1.06],[-4.33,7.5,1.34],[-2.17,7.5,1.15],[0.0,7.5,1.17],[2.17,7.5,1.46],[4.33,7.5,1.3],[6.5,7.5,1.34],[8.66,7.5,1.46],[10.83,7.5,1.55],[12.99,7.5,1.27],[15.16,7.5,1.37],[-31.39,9.38,2.07],[-29.23,9.38,0],[-27.06,9.38,0],[-24.9,9.38,0],[-22.73,9.38,0],[-20.57,9.38,0],[-18.4,9.38,0],[-16.24,9.38,1.42],[-14.07,9.38,1.27],[-11.91,9.38,1.32],[-9.74,9.38,1.29],[-7.58,9.38,1.56],[-5.41,9.38,1.42],[-3.25,9.38,1.53],[-1.08,9.38,1.57],[1.08,9.38,1.16],[3.25,9.38,1.34],[5.41,9.38,1.57],[7.58,9.38,1.5],[9.74,9.38,1.08],[11.91,9.38,1.07],[14.07,9.38,1.27],[16.24,9.38,1.04],[-32.48,11.25,0],[-30.31,11.25,0],[-28.15,11.25,0],[-25.98,11.25,0],[-23.82,11.25,0],[-21.65,11.25,0],[-19.49,11.25,0],[-17.32,11.25,1.14],[-15.16,11.25,1.04],[-12.99,11.25,1.4],[-10.83,11.25,1.47],[-8.66,11.25,1.54],[-6.5,11.25,1.09],[-4.33,11.25,1.43],[-2.17,11.25,1.4],[0.0,11.25,1.09],[2.17,11.25,1.53],[4.33,11.25,1.58],[6.5,11.25,1.13],[8.66,11.25,1.57],[10.83,11.25,1.24],[12.99,11.25,1.29],[15.16,11.25,1.59],[-31.39,13.12,0],[-29.23,13.12,0],[-27.06,13.12,0],[-24.9,13.12,0],[-22.73,13.12,0],[-20.57,13.12,0],[-18.4,13.12,1.5],[-16.24,13.12,1.1],[-14.07,13.12,1.26],[-11.91,13.12,1.31],[-9.74,13.12,1.2],[-7.58,13.12,1.12],[-5.41,13.12,1.19],[-3.25,13.12,1.43],[-1.08,13.12,1.01],[1.08,13.12,1.33],[3.25,13.12,1.26],[5.41,13.12,1.01],[7.58,13.12,1.2],[9.74,13.12,1.37],[11.91,13.12,1.31],[14.07,13.12,1.04],[16.24,13.12,1.59],[-32.48,15.0,0],[-30.31,15.0,0],[-28.15,15.0,0],[-25.98,15.0,0],[-23.82,15.0,0],[-21.65,15.0,0],[-19.49,15.0,1.47],[-17.32,15.0,1.58],[-15.16,15.0,1.06],[-12.99,15.0,1.16],[-10.83,15.0,1.02],[-8.66,15.0,1.47],[-6.5,15.0,1.16],[-4.33,15.0,1.08],[-2.17,15.0,1.25],[0.0,15.0,1.55],[2.17,15.0,1.49],[4.33,15.0,1.16],[6.5,15.0,1.09],[8.66,15.0,1.55],[10.83,15.0,1.34],[12.99,15.0,1.42],[15.16,15.0,1.05],[-31.39,16.88,0],[-29.23,16.88,0],[-27.06,16.88,0],[-24.9,16.88,0],[-22.73,16.88,0],[-20.57,16.88,0],[-18.4,16.88,1.03],[-16.24,16.88,1.41],[-14.07,16.88,1.26],[-11.91,16.88,1.04],[-9.74,16.88,1.56],[-7.58,16.88,1.38],[-5.41,16.88,1.48],[-3.25,16.88,1.05],[-1.08,16.88,1.51],[1.08,16.88,1.04],[3.25,16.88,1.52],[5.41,16.88,1.27],[7.58,16.88,1.2],[9.74,16.88,1.33],[11.91,16.88,1.56],[14.07,16.88,1.16],[16.24,16.88,1.08]]};
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv,.tile').forEach(el=>io.observe(el));
+// lightbox
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbimg');
+document.querySelectorAll('.gcard button').forEach(b=>b.onclick=()=>{lbi.src=b.dataset.img;lb.classList.add('on')});
+lb.onclick=()=>lb.classList.remove('on');
+// tilt
+function tilt(el,max){el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform=`rotateY(${x*max}deg) rotateX(${-y*max}deg) translateZ(10px)`});el.addEventListener('pointerleave',()=>el.style.transform='')}
+document.querySelectorAll('.gcard .ph').forEach(e=>tilt(e,14));tilt(document.getElementById('pcard'),6);
+// hero parallax
+const hi=document.getElementById('heroimg');
+addEventListener('pointermove',e=>{if(innerWidth<860)return;const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;hi.style.transform=`translate(${x*-22}px,${y*-12}px) rotateY(${x*4}deg)`});
+addEventListener('scroll',()=>{const s=Math.min(scrollY,700);document.querySelector('.hero-txt').style.transform=`translateY(calc(-52% + ${s*.25}px))`},{passive:true});
+// rail
+const secs=[...document.querySelectorAll('section[data-label]')],rail=document.getElementById('rail'),ball=document.getElementById('ball'),fill=document.getElementById('fill');
+const dots=secs.map((s,i)=>{const a=document.createElement('a');a.href='#'+s.id;a.innerHTML='<span>'+s.dataset.label+'</span>';a.style.top=(i/(secs.length-1)*100)+'%';rail.appendChild(a);return a});
+let cur=-1;
+function setActive(i){if(i===cur)return;const first=cur<0;cur=i;dots.forEach((d,k)=>d.classList.toggle('on',k===i));ball.classList.remove('land');ball.style.transitionDuration=first?'0s':'.9s';ball.style.top=dots[i].style.top;if(!first)setTimeout(()=>{ball.classList.add('land')},880)}
+function onScroll(){const mid=scrollY+innerHeight*.45;let i=0;secs.forEach((s,k)=>{if(s.offsetTop<=mid)i=k});setActive(i);const p=scrollY/(document.documentElement.scrollHeight-innerHeight);fill.style.height=(p*100)+'%'}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+// bento fly-in directions
+const dirs=[['-120px','-80px','-6deg'],['120px','-80px','5deg'],['-120px','80px','4deg'],['120px','80px','-5deg'],['0px','110px','0deg']];
+document.querySelectorAll('.tile').forEach((t,i)=>{const d=dirs[i%dirs.length];t.style.setProperty('--fx',d[0]);t.style.setProperty('--fy',d[1]);t.style.setProperty('--fr',d[2]);t.style.setProperty('--d',(i%4)*110)});
+// hex map
+(function(){
+ const R=HEX.R,H=HEX.hex,g=H[HEX.gym];const c30=Math.cos(Math.PI/6),k=17;
+ const P=(x,y,z)=>[(x-y)*c30*k, (x+y)*.5*k - z*k*.55];
+ const svg=document.getElementById('map');
+ const order=H.map((h,i)=>i).sort((a,b)=>(H[a][0]+H[a][1])-(H[b][0]+H[b][1]));
+ let minx=1e9,maxx=-1e9,miny=1e9,maxy=-1e9,out='',gp;
+ const defs='<defs><linearGradient id="gt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a3d24"/><stop offset="1" stop-color="#2b2315"/></linearGradient><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd77a"/><stop offset="1" stop-color="#d9981a"/></linearGradient><filter id="gl"><feGaussianBlur stdDeviation="6"/></filter></defs>';
+ order.forEach(i=>{const [x,y,hz]=H[i];const isg=i===HEX.gym;const hgt=isg?3.2:hz;const r=R*.93;
+  const top=[],bot=[];for(let a=0;a<6;a++){const an=Math.PI/180*(60*a+30);const vx=x+r*Math.cos(an),vy=y+r*Math.sin(an);top.push(P(vx,vy,hgt));bot.push(P(vx,vy,0))}
+  top.concat(bot).forEach(p=>{minx=Math.min(minx,p[0]);maxx=Math.max(maxx,p[0]);miny=Math.min(miny,p[1]);maxy=Math.max(maxy,p[1])});
+  const tp=top.map(p=>p.map(n=>n.toFixed(1)).join(',')).join(' ');
+  if(hz===0){out+=`<polygon points="${tp}" fill="#12232c" stroke="rgba(110,170,200,.28)" stroke-width="1"/>`;return}
+  let sides='';for(let a=0;a<6;a++){const b=(a+1)%6;const ang=Math.PI/180*(60*a+60);const nx=Math.cos(ang),ny=Math.sin(ang);if((nx+ny)>0.1){sides+=`<polygon points="${top[a]} ${top[b]} ${bot[b]} ${bot[a]}" fill="${isg?'#9a6a0c':'#14100a'}" stroke="rgba(242,182,50,.25)" stroke-width=".6"/>`}}
+  out+=`<g class="hx">${sides}<polygon points="${tp}" fill="${isg?'url(#gg)':'url(#gt)'}" stroke="rgba(242,182,50,${isg?1:.5})" stroke-width="${isg?2:1}"/></g>`;
+  if(isg)gp=P(x,y,hgt)});
+ const pad=10;const vb=[minx-pad,miny-pad-60,maxx-minx+pad*2,maxy-miny+pad*2+60];
+ svg.setAttribute('viewBox',vb.join(' '));
+ const lab=(t,x,y)=>{const p=P(x,y,2);return `<text x="${p[0]}" y="${p[1]}" fill="rgba(255,255,255,.55)" font-family="Inter" font-size="13" font-weight="600" letter-spacing="3" text-anchor="middle">${t}</text>`};
+ svg.innerHTML=defs+`<ellipse cx="${gp[0]}" cy="${gp[1]+40}" rx="160" ry="80" fill="rgba(242,182,50,.18)" filter="url(#gl)"/>`+out+lab('MUMBAI',-27,-3)+lab('NAVI MUMBAI',-8,-8)+lab('PANVEL',6,6);
+ const pin=document.getElementById('pin');
+ function place(){const bx=document.getElementById('mapbox').getBoundingClientRect();const s=Math.min(bx.width/vb[2],bx.height/vb[3]);const ox=(bx.width-vb[2]*s)/2,oy=(bx.height-vb[3]*s)/2;pin.style.left=(ox+(gp[0]-vb[0])*s)+'px';pin.style.top=(oy+(gp[1]-vb[1])*s+2)+'px'}
+ place();addEventListener('resize',place);
+})();
+</script>
+</body>
+</html>
