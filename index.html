@@ -116,6 +116,26 @@ nav .call:hover{transform:scale(1.05)}
 .tile.sx>div{position:relative}
 .tile.sx.gl .art{color:rgba(255,140,110,.55)}
 .tile.ph.tall,.tile.ph.wide{grid-column:auto;grid-row:auto}
+.gal-head{margin-bottom:36px}.gal-head h2{font-size:clamp(30px,4vw,56px);margin-top:18px}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.gal div{border-radius:22px;overflow:hidden;border:1px solid var(--line);aspect-ratio:3/4}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s var(--ease)}
+.gal div:hover img{transform:scale(1.06)}
+#photos{padding-bottom:40px}
+/* reviews 6-col grid */
+.bento{grid-template-columns:repeat(6,1fr)!important}
+.bento>.tile{grid-column:span 2!important;grid-row:auto!important}
+.bento>.tile.rc:nth-last-child(-n+2){grid-column:span 3!important}
+@media(max-width:860px){
+ .gal{grid-template-columns:1fr 1fr;gap:10px}.gal div{border-radius:16px}
+ .bento{grid-template-columns:1fr!important}.bento>.tile,.bento>.tile.rc:nth-last-child(-n+2){grid-column:auto!important}
+ footer{padding:18px 0 20px!important;font-size:11.5px!important}footer .wrap{padding:0 20px}
+ .pcard{transform-style:flat!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.2),0 20px 40px -24px rgba(0,0,0,.9)!important}
+ .pcard.hot{box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 24px 50px -28px rgba(230,59,46,.5)!important}
+ .pcard:after{display:none!important}
+ .btn.go{animation:none!important;box-shadow:0 0 0 1px rgba(255,255,255,.25) inset,0 0 26px rgba(255,100,60,.55)!important}
+ .btn.sec{backdrop-filter:none}
+}
 /* review cards */
 .bento{grid-template-columns:repeat(3,1fr);grid-auto-rows:auto}
 .tile.big,.tile.wide,.tile.tall{grid-column:auto;grid-row:auto}
@@ -213,7 +233,6 @@ footer a{color:var(--gold)}
 .hero-cta .btn .ic,.visit .btn .ic{transition:transform .35s var(--ease);stroke-width:2.2}
 .hero-cta .btn:hover .ic,.visit .btn:hover .ic{transform:translateX(3px) rotate(-8deg)}
 .hero-cta .btn.sec:hover,.visit .btn.sec:hover{border-color:rgba(255,120,90,.7);box-shadow:0 0 22px rgba(255,100,60,.3),inset 0 1px 0 rgba(255,255,255,.2)}
-.mbar{display:none}
 .hx{animation:hxw 4s ease-in-out infinite}
 @keyframes hxw{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
 @media(max-width:860px){
@@ -230,9 +249,6 @@ footer a{color:var(--gold)}
  .bento{grid-template-columns:1fr 1fr;gap:12px;grid-auto-rows:minmax(150px,auto)}
  .tile{padding:20px;border-radius:22px}.tile.big{grid-column:span 2;grid-row:span 1}.tile.wide{grid-column:span 2}.tile.tall{grid-row:span 1}
  .rail{right:8px;height:200px}.rail a span{display:none}
-  .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:70;gap:10px;animation:fadeup 1s 2.4s both}
- .mbar a{flex:1;text-align:center;padding:15px;border-radius:99px;font-weight:600;font-size:15px;backdrop-filter:blur(12px)}
- .mbar .c{background:var(--gold);color:#fff}.mbar .w{background:rgba(20,17,12,.85);border:1px solid rgba(230,59,46,.5);color:var(--gold)}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.tile{opacity:1;transform:none}.hero-txt h1 .w>span,.hero-sub,.hero-cta,.badge{opacity:1;transform:none}}
 </style>
@@ -254,7 +270,6 @@ footer a{color:var(--gold)}
  </div></div>
  <div class="hero-rw" aria-hidden="true"><img src="hero-r.png" alt=""><i class="st"></i></div>
  <img class="hero-img hero-c" id="heroimg" src="hero-c.jpg" alt="Athlete portrait (placeholder photo)">
- <div class="badge"><span class="stars">★★★★★</span><br><b>4.8</b> <small>Google rating · 911 reviews</small></div>
   <div class="hero-fade"></div>
 </section>
 
@@ -291,13 +306,17 @@ footer a{color:var(--gold)}
  </div>
 </div></section>
 
+<section id="photos"><div class="wrap">
+ <div class="rv gal-head"><div class="eyebrow">Photos</div><h2>See the <span class="gold">floor.</span></h2></div>
+ <div class="gal"><div class="rv"><img loading="lazy" src="func.jpg" alt="Shree Samarth Gym"></div><div class="rv"><img loading="lazy" src="floor.jpg" alt="Shree Samarth Gym"></div><div class="rv"><img loading="lazy" src="cardio.jpg" alt="Shree Samarth Gym"></div><div class="rv"><img loading="lazy" src="smith.jpg" alt="Shree Samarth Gym"></div></div>
+</div></section>
+
 <section id="reviews" data-label="Reviews"><div class="wrap">
  <div class="rev-head rv"><div><div class="eyebrow">Google reviews</div><h2>What members<br><span class="gold">say.</span></h2></div>
   <a class="btn sec" href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">All reviews on Google →</a></div>
  <div class="bento" id="bento" data-v="a">
 <div class="tile stat gl sx"><svg class="art" viewBox="0 0 300 200" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="translate(196 22) scale(2.6)"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></g><g transform="translate(246 118) scale(1.2) rotate(14 12 12)"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></g><g transform="translate(196 140) scale(.9) rotate(-12 12 12)"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></g><path d="M262 40l12-10M270 58l16-2M256 22l4-14"/></svg><div><div class="n gold">4.8</div><span class="s">Google rating</span></div></div>
 <div class="tile stat sx"><svg class="art" viewBox="0 0 300 200" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M178 30h92a12 12 0 0 1 12 12v50a12 12 0 0 1-12 12h-52l-22 20v-20h-18a12 12 0 0 1-12-12V42a12 12 0 0 1 12-12z"/><path d="M196 56h72M196 74h46"/><path d="M40 20l8 12-14-2 10 10M96 34l5 9M70 52l-9 7"/><g transform="translate(206 140)"><rect x="0" y="10" width="10" height="26" rx="2"/><rect x="12" y="4" width="8" height="38" rx="2"/><path d="M20 23h30"/><rect x="50" y="4" width="8" height="38" rx="2"/><rect x="60" y="10" width="10" height="26" rx="2"/></g></svg><div><div class="n">911</div><span class="s">Google reviews</span></div></div>
-<div class="tile ph tall"><img loading="lazy" src="func.jpg" alt=""></div>
 <div class="tile rc"><div class="stars">★★★★★</div><p class="q sm">I&#x27;ve had a really good experience at this gym! The gym is well-maintained and has almost all the equipment you need for a good workout.
 
 A special mention to the trainer, Anirban sir, who is genuinely kind, supportive, and dedicated. He keeps track of our weight and diet and makes sure we follow a proper workout routine, starting with warm-ups, followed by exercises, and ending with cool-down stretches. The cool-down session especially helps with post-workout relaxation and recovery.
@@ -314,15 +333,11 @@ A new routine added to my daily basis🤩</p><div class="who"><img class="av" sr
 
 Once you visit this Gym I would highly recommend you that you must take training from Yash More (Trainer)</p><div class="who"><img class="av" src="av/a6.jpg" alt="" loading="lazy"><div class="nm"><b>Ujwal Bagde</b><em>4 weeks ago on Google</em></div></div><a href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">Read on Google →</a></div>
   <div class="credit">Map data © OpenStreetMap contributors (simplified)</div>
-<div class="tile ph wide"><img loading="lazy" src="floor.jpg" alt=""></div>
-<div class="tile ph "><img loading="lazy" src="cardio.jpg" alt=""></div>
-<div class="tile ph "><img loading="lazy" src="smith.jpg" alt=""></div>
  </div>
 </div></section>
 
 <footer><div class="wrap"><div>Demo website prepared for Shree Samarth Gym.<br>Hero photo is a placeholder from <a href="https://www.pexels.com/license/" target="_blank" rel="noopener">Pexels</a>. Gym photos from Google Maps. Icons: <a href="https://lucide.dev" target="_blank" rel="noopener">Lucide</a> (ISC licence).</div><div>Shree Samarth Gym · Sector 9, New Panvel East<br><a href="tel:+919833769885">098337 69885</a></div></div></footer>
 
-<div class="mbar"><a class="c" href="tel:+919833769885">Call now</a><a class="w" href="https://wa.me/919833769885">WhatsApp</a></div>
 <div class="lb" id="lb"><img id="lbimg" alt=""></div>
 
 <script>
@@ -337,7 +352,7 @@ const lb=document.getElementById('lb'),lbi=document.getElementById('lbimg');
 document.querySelectorAll('.gcard button').forEach(b=>b.onclick=()=>{lbi.src=b.dataset.img;lb.classList.add('on')});
 lb.onclick=()=>lb.classList.remove('on');
 // tilt
-function tilt(el,max){el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform=`rotateY(${x*max}deg) rotateX(${-y*max}deg) translateZ(10px)`});el.addEventListener('pointerleave',()=>el.style.transform='')}
+function tilt(el,max){if(matchMedia('(hover:none)').matches||innerWidth<861)return;el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform=`rotateY(${x*max}deg) rotateX(${-y*max}deg) translateZ(10px)`});el.addEventListener('pointerleave',()=>el.style.transform='')}
 document.querySelectorAll('.gcard .ph').forEach(e=>tilt(e,14));document.querySelectorAll('.pcard').forEach(e=>tilt(e,6));
 // hero parallax
 const hi=document.getElementById('heroimg');
