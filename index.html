@@ -10,7 +10,9 @@
 <style>
 :root{--bg:#080706;--card:#12100d;--line:rgba(255,255,255,.08);--gold:#f2b632;--gold2:#ffd77a;--tx:#f4efe6;--mut:#a79f92;--ease:cubic-bezier(.22,1,.36,1)}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;background:var(--bg)}
+html{scroll-behavior:smooth;background:var(--bg);overflow-x:hidden}
+@keyframes navm{from{opacity:0;transform:translateY(-30px)}}
+.plan>*,.visit>*,.gym-top>*{min-width:0}
 body{font-family:Inter,system-ui,sans-serif;color:var(--tx);background:var(--bg);overflow-x:hidden;-webkit-font-smoothing:antialiased}
 h1,h2,h3,.disp{font-family:'Plus Jakarta Sans',Inter,sans-serif;font-weight:800;letter-spacing:-.03em;line-height:1.02}
 a{color:inherit;text-decoration:none}
@@ -155,7 +157,7 @@ footer a{color:var(--gold)}
 .mbar{display:none}
 @media(max-width:860px){
  section{padding:80px 0}.wrap{padding:0 20px}
- nav{top:10px;padding:6px 8px 6px 16px}nav a.l{display:none}nav .logo{margin:0 10px 0 0}
+ nav{top:10px;left:12px;right:12px;transform:none;animation:navm 1s var(--ease) .3s both;justify-content:space-between;padding:6px 8px 6px 16px}nav a.l{display:none}nav .logo{margin:0 10px 0 0}
  .hero-txt{top:46%}.hero-txt h1{font-size:clamp(46px,14vw,80px)}
  .hero-img{height:62vh;right:-14vw;opacity:.9}
  .hero-sub{font-size:15px;max-width:280px}
@@ -167,7 +169,7 @@ footer a{color:var(--gold)}
  .bento{grid-template-columns:1fr 1fr;gap:12px;grid-auto-rows:minmax(150px,auto)}
  .tile{padding:20px;border-radius:22px}.tile.big{grid-column:span 2;grid-row:span 1}.tile.wide{grid-column:span 2}.tile.tall{grid-row:span 1}
  .rail{right:8px;height:200px}.rail a span{display:none}
- .pcard{padding:30px}.pcard .price{font-size:50px}
+ .pcard{padding:26px}.pcard .price{font-size:clamp(34px,10.5vw,50px)}
  .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:70;gap:10px;animation:fadeup 1s 2.4s both}
  .mbar a{flex:1;text-align:center;padding:15px;border-radius:99px;font-weight:600;font-size:15px;backdrop-filter:blur(12px)}
  .mbar .c{background:var(--gold);color:#150f02}.mbar .w{background:rgba(20,17,12,.85);border:1px solid rgba(242,182,50,.5);color:var(--gold)}
