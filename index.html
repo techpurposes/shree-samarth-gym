@@ -104,6 +104,31 @@ nav .call:hover{transform:scale(1.05)}
 .who b{display:block;font-weight:600;color:var(--tx)}.who em{font-style:normal;color:var(--mut);font-size:12.5px}
 .who a{color:var(--gold);font-weight:600;white-space:nowrap;display:inline-flex;gap:6px;transition:.3s}
 .who a:hover{gap:11px}
+/* review cards */
+.bento{grid-template-columns:repeat(3,1fr);grid-auto-rows:auto}
+.tile.big,.tile.wide,.tile.tall{grid-column:auto;grid-row:auto}
+.tile.stat,.tile.ph{min-height:230px}
+.tile.rc{padding:26px;justify-content:flex-start;gap:16px;border-radius:20px}
+.rc .stars{margin:0}
+.rc .q{margin:0}
+.rc .who{margin-top:auto;justify-content:flex-start;gap:12px;flex-wrap:wrap}
+.rc .av{width:44px;height:44px;border-radius:50%;object-fit:cover;flex:none;border:1px solid var(--line)}
+.rc>a,.rc .rl{margin-top:0}
+.rc .more{color:var(--gold);font-weight:600;font-size:13.5px}
+.rc>a{color:var(--gold);font-weight:600;font-size:13.5px;white-space:nowrap}
+.rc{display:flex}
+#bento[data-v=a] .rc .who{order:3}
+#bento[data-v=a] .rc>a{order:4}
+#bento[data-v=b] .rc .who{order:1;flex-direction:column;align-items:flex-start;gap:10px;margin-top:0}
+#bento[data-v=b] .rc .av{width:56px;height:56px}
+#bento[data-v=b] .rc .stars{order:2}
+#bento[data-v=b] .rc .q{order:3}
+#bento[data-v=b] .rc>a{order:4;margin-top:auto}
+#bento[data-v=a] .rc .stars{order:1}#bento[data-v=a] .rc .q{order:2}
+@media(max-width:900px){.bento{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){.tile.rc,.tile.stat,.tile.ph{grid-column:auto!important;grid-row:auto!important}}
+@media(max-width:600px){.bento{grid-template-columns:1fr!important}.tile.rc{padding:20px}}
+
 .tile.ph{padding:0}.tile.ph img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;transition:transform 1.4s var(--ease)}
 .tile.ph:hover img{transform:scale(1.07)}
 .tile.ph:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 60%,rgba(8,7,6,.6))}
@@ -251,29 +276,29 @@ footer a{color:var(--gold)}
 <section id="reviews" data-label="Reviews"><div class="wrap">
  <div class="rev-head rv"><div><div class="eyebrow">Google reviews</div><h2>What members<br><span class="gold">say.</span></h2></div>
   <a class="btn sec" href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">All reviews on Google →</a></div>
- <div class="bento" id="bento">
+ <div class="bento" id="bento" data-v="a">
 <div class="tile stat gl"><span class="stars">★★★★★</span><div><div class="n gold">4.8</div><span class="s">Google rating</span></div></div>
-<div class="tile big"><div><div class="stars" style="margin-bottom:14px">★★★★★</div><p class="q sm">I&#x27;ve had a really good experience at this gym! The gym is well-maintained and has almost all the equipment you need for a good workout.
+<div class="tile rc"><div class="stars">★★★★★</div><p class="q sm">I&#x27;ve had a really good experience at this gym! The gym is well-maintained and has almost all the equipment you need for a good workout.
 
 A special mention to the trainer, Anirban sir, who is genuinely kind, supportive, and dedicated. He keeps track of our weight and diet and makes sure we follow a proper workout routine, starting with warm-ups, followed by exercises, and ending with cool-down stretches. The cool-down session especially helps with post-workout relaxation and recovery.
 
-Overall, a great place to work out with a supportive trainers and a positive environment. Definitely recommended!</p></div><div class="who"><div><b>Chinmayee Menge</b><em>3 weeks ago on Google</em></div><a href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">Read on Google →</a></div></div>
+Overall, a great place to work out with a supportive trainers and a positive environment. Definitely recommended!</p><div class="who"><img class="av" src="av/a1.jpg" alt="" loading="lazy"><div class="nm"><b>Chinmayee Menge</b><em>3 weeks ago on Google</em></div></div><a href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">Read on Google →</a></div>
 <div class="tile ph tall"><img loading="lazy" src="func.jpg" alt=""></div>
 <div class="tile stat"><div class="n">911</div><span class="s">Google reviews</span></div>
 <div class="tile stat"><div class="n">834</div><span class="s">five-star reviews out of 911</span><div class="bar"><i></i></div></div>
 <div class="tile ph wide"><img loading="lazy" src="floor.jpg" alt=""></div>
 <div class="tile ph "><img loading="lazy" src="cardio.jpg" alt=""></div>
-<div class="tile wide"><div><div class="stars" style="margin-bottom:14px">★★★★★</div><p class="q sm">Really a great and friendly gym! The atmosphere is positive, comfortable, and welcoming. A special mention to our trainer, Mr. Arjun Sir, who is one of the best trainers I’ve come across. He is supportive, motivating, and always guides us with the right techniques and workouts.
+<div class="tile rc"><div class="stars">★★★★★</div><p class="q sm">Really a great and friendly gym! The atmosphere is positive, comfortable, and welcoming. A special mention to our trainer, Mr. Arjun Sir, who is one of the best trainers I’ve come across. He is supportive, motivating, and always guides us with the right techniques and workouts.
 
 Highly recommended for anyone looking for a friendly environment, good training, and genuine support on their fitness journey! 💪✨.
-A new routine added to my daily basis🤩</p></div><div class="who"><div><b>Kanchana J Santhosh</b><em>2 months ago on Google</em></div><a href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">Read on Google →</a></div></div>
-<div class="tile wide"><div><div class="stars" style="margin-bottom:14px">★★★★★</div><p class="q">Just started at Shree Samarth Gym and having a great experience! The gym is quite good, well-maintained with good equipment. Special mention to the trainer Anirban sir - he is helpful, knowledgeable and always ready to guide you with proper form.</p></div><div class="who"><div><b>Sreya Saini</b><em>4 weeks ago on Google</em></div><a href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">Read on Google →</a></div></div>
-<div class="tile wide"><div><div class="stars" style="margin-bottom:14px">★★★★★</div><p class="q">A new routine  started with a goal to acheive a fit and strong body. For that we  have got a super trainer Arjun sir. I am really greatful to join this gym and getting a dedicated trainer like arjun sir for inspiring me to achieve my goal and become a stronger women.</p></div><div class="who"><div><b>arya pillai</b><em>2 months ago on Google</em></div><a href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">Read on Google →</a></div></div>
-<div class="tile wide"><div><div class="stars" style="margin-bottom:14px">★★★★★</div><p class="q">Really happy with this gym! The atmosphere is very friendly and comfortable, and everyone is supportive. A special mention to our trainer, Arjun Sir, he is really good, patient, and always motivates and guides us properly. He makes workouts more enjoyable and keeps us motivated to stay consistent. Overall, a great place to work out! 💪😊</p></div><div class="who"><div><b>Gaurigarima Nair</b><em>2 months ago on Google</em></div><a href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">Read on Google →</a></div></div>
+A new routine added to my daily basis🤩</p><div class="who"><img class="av" src="av/a2.jpg" alt="" loading="lazy"><div class="nm"><b>Kanchana J Santhosh</b><em>2 months ago on Google</em></div></div><a href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">Read on Google →</a></div>
+<div class="tile rc"><div class="stars">★★★★★</div><p class="q">Just started at Shree Samarth Gym and having a great experience! The gym is quite good, well-maintained with good equipment. Special mention to the trainer Anirban sir - he is helpful, knowledgeable and always ready to guide you with proper form.</p><div class="who"><img class="av" src="av/a3.jpg" alt="" loading="lazy"><div class="nm"><b>Sreya Saini</b><em>4 weeks ago on Google</em></div></div><a href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">Read on Google →</a></div>
+<div class="tile rc"><div class="stars">★★★★★</div><p class="q">A new routine  started with a goal to acheive a fit and strong body. For that we  have got a super trainer Arjun sir. I am really greatful to join this gym and getting a dedicated trainer like arjun sir for inspiring me to achieve my goal and become a stronger women.</p><div class="who"><img class="av" src="av/a4.jpg" alt="" loading="lazy"><div class="nm"><b>arya pillai</b><em>2 months ago on Google</em></div></div><a href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">Read on Google →</a></div>
+<div class="tile rc"><div class="stars">★★★★★</div><p class="q">Really happy with this gym! The atmosphere is very friendly and comfortable, and everyone is supportive. A special mention to our trainer, Arjun Sir, he is really good, patient, and always motivates and guides us properly. He makes workouts more enjoyable and keeps us motivated to stay consistent. Overall, a great place to work out! 💪😊</p><div class="who"><img class="av" src="av/a5.jpg" alt="" loading="lazy"><div class="nm"><b>Gaurigarima Nair</b><em>2 months ago on Google</em></div></div><a href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">Read on Google →</a></div>
 <div class="tile ph "><img loading="lazy" src="smith.jpg" alt=""></div>
-<div class="tile wide"><div><div class="stars" style="margin-bottom:14px">★★★★★</div><p class="q">I would recommend if you want to Join Gym you must Visit Shree Samarth Gym. Its is recommended that Trainer Yash More is very good at training. Whatever you want muscle gain or loss he will train you accordingly and will take care of your Diet Plan and keep taking follow up from you.
+<div class="tile rc"><div class="stars">★★★★★</div><p class="q">I would recommend if you want to Join Gym you must Visit Shree Samarth Gym. Its is recommended that Trainer Yash More is very good at training. Whatever you want muscle gain or loss he will train you accordingly and will take care of your Diet Plan and keep taking follow up from you.
 
-Once you visit this Gym I would highly recommend you that you must take training from Yash More (Trainer)</p></div><div class="who"><div><b>Ujwal Bagde</b><em>4 weeks ago on Google</em></div><a href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">Read on Google →</a></div></div>
+Once you visit this Gym I would highly recommend you that you must take training from Yash More (Trainer)</p><div class="who"><img class="av" src="av/a6.jpg" alt="" loading="lazy"><div class="nm"><b>Ujwal Bagde</b><em>4 weeks ago on Google</em></div></div><a href="https://www.google.com/maps/place/Shree+Samarth+Gym/data=!4m7!3m6!1s0x3be7e84568176887:0x29bcef3d81cfe69e!8m2!3d19.00385!4d73.1216791!16s%2Fg%2F11cry0jmth!19sChIJh2gXaEXo5zsRnubPgT3vvCk" target="_blank" rel="noopener">Read on Google →</a></div>
 <div class="tile stat gl"><div class="n gold">91%</div><span class="s">of Google reviews are five-star</span></div>
  </div>
 </div></section>
